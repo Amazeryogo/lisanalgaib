@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practice CBT | choose a paper</title>
+<style>
+:root{--navy:#233d5e;--blue:#3e5f91;--mid:#286090;--bg:#f3f5f8;--panel:#fff;--border:#cbd4df;--text:#202a36;--muted:#637286;--ok:#25a56a;--warn:#9a5b00}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Roboto,Arial,Helvetica,sans-serif}
+header{background:var(--navy);color:#fff;padding:14px 18px;box-shadow:0 2px 6px #0002}
+header h1{margin:0;font-size:20px;font-weight:700;letter-spacing:.2px}
+header p{margin:2px 0 0;font-size:13px;opacity:.85}
+main{max-width:980px;margin:18px auto 40px;padding:0 14px}
+.tabs{display:flex;gap:0;border-bottom:2px solid var(--navy)}
+.tabs button{flex:1;padding:11px 14px;border:1px solid var(--border);border-bottom:0;background:#e7ecf2;color:var(--navy);font:bold 15px Arial,sans-serif;cursor:pointer;border-radius:5px 5px 0 0;margin-right:4px}
+.tabs button.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel{display:none;background:var(--panel);border:1px solid var(--border);border-top:0;border-radius:0 0 6px 6px;padding:18px 18px 20px;box-shadow:0 1px 3px #152b4315}
+.panel.active{display:block}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+label.f{display:block;font-size:13px;font-weight:700;color:#344b66;margin-bottom:4px}
+select,input[type=number],input[type=text]{width:100%;padding:8px 10px;border:1px solid #aebed0;border-radius:5px;background:#fff;font:15px Arial,sans-serif;color:var(--text)}
+select:focus,input:focus{outline:3px solid #8fc4f3;outline-offset:1px}
+.info{margin:14px 0 0;padding:12px 14px;background:#f5f8fc;border:1px solid #d5deea;border-left:4px solid var(--blue);border-radius:5px;font-size:14px}
+.info table{border-collapse:collapse;margin-top:6px}.info td,.info th{padding:3px 10px 3px 0;text-align:left;vertical-align:top}
+.row{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin-top:14px}
+.row .grow{flex:1;min-width:160px}
+.btn{display:inline-block;padding:10px 20px;border:1px solid var(--navy);border-radius:4px;background:var(--navy);color:#fff;font:bold 15px Arial,sans-serif;cursor:pointer;text-decoration:none}
+.btn.secondary{background:#fff;color:var(--navy)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+fieldset{border:1px solid var(--border);border-radius:5px;margin:0 0 12px;padding:10px 12px}
+legend{font-weight:700;color:#344b66;padding:0 5px;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid #aebed0;border-radius:16px;background:#fff;cursor:pointer;font-size:14px;user-select:none}
+.chip input{margin:0}
+.chip.on{background:#e3edf8;border-color:var(--blue)}
+.subj{display:grid;grid-template-columns:auto 90px 1fr;gap:6px 12px;align-items:center}
+.subj .avail{font-size:13px;color:var(--muted)}
+.subj .avail.short{color:#b42318;font-weight:700}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+.warn{color:var(--warn)}
+.linkbox{margin-top:10px;font-size:12px;color:var(--muted);word-break:break-all}
+.toggle{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px}
+footer{max-width:980px;margin:0 auto 30px;padding:0 14px;font-size:12px;color:var(--muted)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.tabs button{font-size:14px;padding:10px 8px}.panel{padding:14px 12px}.subj{grid-template-columns:auto 80px}.subj .avail{grid-column:1/-1;margin:-4px 0 4px}}
+</style>
+</head>
+<body>
+<header><h1>Practice CBT</h1><p>TCS iON-style computer-based tests from the question bank: past papers or random papers.</p></header>
+<main>
+ <div class="tabs" role="tablist">
+  <button id="tabPaper" class="active" role="tab" aria-selected="true" onclick="showTab('paper')">Past paper</button>
+  <button id="tabRandom" role="tab" aria-selected="false" onclick="showTab('random')">Random paper</button>
+ </div>
+
+ <section id="panelPaper" class="panel active" aria-labelledby="tabPaper">
+  <div class="grid">
+   <div><label class="f" for="pExam">Exam</label><select id="pExam"></select></div>
+   <div><label class="f" for="pYear">Year</label><select id="pYear"></select></div>
+   <div><label class="f" for="pPaper">Paper</label><select id="pPaper"></select></div>
+  </div>
+  <div id="pInfo" class="info">Loading papers…</div>
+  <div class="row">
+   <div><label class="f" for="pTime">Time (minutes)</label><input id="pTime" type="number" min="1" max="600" step="1" style="width:130px"></div>
+   <div class="grow"></div>
+   <a id="pStart" class="btn" href="#">Start this paper</a>
+  </div>
+  <div id="pLink" class="linkbox"></div>
+ </section>
+
+ <section id="panelRandom" class="panel" aria-labelledby="tabRandom">
+  <fieldset><legend>Exams</legend>
+   <div id="rExams" class="chips"></div>
+   <label class="toggle"><input id="rCoaching" type="checkbox"> Include questions from Others (JEE Main level with JEE Main, JEE Advanced level with JEE Advanced)</label>
+  </fieldset>
+  <fieldset><legend>Subjects and number of questions per subject</legend><div id="rSubjects" class="subj"></div></fieldset>
+  <fieldset><legend>Question types</legend><div id="rTypes" class="chips"></div>
+   <p class="note">Paragraph questions that share a passage are drawn together. Only live questions with a checkable key are drawn.</p></fieldset>
+  <div class="grid">
+   <div><label class="f" for="rY1">From year</label><select id="rY1"></select></div>
+   <div><label class="f" for="rY2">To year</label><select id="rY2"></select></div>
+   <div><label class="f" for="rTime">Time (minutes)</label><input id="rTime" type="number" min="1" max="600" step="1"><p class="note" id="rTimeNote"></p></div>
+  </div>
+  <div class="row">
+   <div class="grow"><label class="f" for="rSeed">Seed (the same seed gives the same paper)</label><input id="rSeed" type="text" maxlength="40" autocomplete="off" spellcheck="false"></div>
+   <button class="btn secondary" type="button" onclick="newSeed()">New seed</button>
+  </div>
+  <div id="rInfo" class="info">Loading the question pool…</div>
+  <div class="row"><div class="grow"></div><a id="rStart" class="btn" href="#">Start random paper</a></div>
+  <div id="rLink" class="linkbox"></div>
+ </section>
+</main>
+<footer>Your attempt is saved in this browser until you submit. Answer keys and solutions are shown after submission.</footer>
+<script src="js/qb.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let PAPERS=[],INDEX=null,timeTouched=false;
+const MIN_PER_Q={'jee-main':2.4,'jee-advanced':3.3,'nest':3,'kvpy':1.5,'iat':3};
+function showTab(t){
+ ['paper','random'].forEach(x=>{const on=x===t;$('tab'+(x==='paper'?'Paper':'Random')).classList.toggle('active',on);$('tab'+(x==='paper'?'Paper':'Random')).setAttribute('aria-selected',on);$('panel'+(x==='paper'?'Paper':'Random')).classList.toggle('active',on);});
+ history.replaceState(null,'',t==='random'?'#random':'#');
+}
+const absLink=href=>new URL(href,location.href).href;
+/* ---------------- past papers ---------------- */
+function yearLabel(y){return y?String(y):'Undated'}
+function fillExam(){
+ const exams=QB.EXAMS.filter(e=>PAPERS.some(p=>p.exam===e.name));
+ $('pExam').innerHTML=exams.map(e=>`<option value="${esc(e.name)}">${esc(e.name)} (${PAPERS.filter(p=>p.exam===e.name).length})</option>`).join('');
+ fillYear();
+}
+function fillYear(){
+ const ex=$('pExam').value;const ys=[...new Set(PAPERS.filter(p=>p.exam===ex).map(p=>p.year||0))].sort((a,b)=>b-a);
+ $('pYear').innerHTML=ys.map(y=>`<option value="${y}">${yearLabel(y)}</option>`).join('');fillPaper();
+}
+function fillPaper(){
+ const ex=$('pExam').value,y=Number($('pYear').value);const ps=PAPERS.filter(p=>p.exam===ex&&(p.year||0)===y);
+ $('pPaper').innerHTML=ps.map(p=>`<option value="${esc(p.slug)}">${esc(p.paper)}</option>`).join('');showPaper(true);
+}
+function curPaper(){return PAPERS.find(p=>p.slug===$('pPaper').value)}
+function showPaper(resetTime){
+ const p=curPaper();if(!p){$('pInfo').textContent='No paper.';return;}
+ if(resetTime)$('pTime').value=p.time;
+ const subj=Object.entries(p.subjects).map(([s,c])=>`${esc(s)} ${c}`).join(' · ');
+ const types=Object.entries(p.types).map(([t,c])=>`${esc(QB.TYPE_NAMES[t]||t)} ${c}`).join(' · ');
+ $('pInfo').innerHTML=`<b>${esc(p.paper)}</b><table>
+  <tr><th>Questions</th><td>${p.count}${p.keyed<p.count?` <span class="warn">(${p.keyed} scored; ${p.count-p.keyed} shown but not scored: dropped, held, no key or a key in words)</span>`:''}</td></tr>
+  <tr><th>Subjects</th><td>${subj}</td></tr><tr><th>Types</th><td>${types}</td></tr>
+  <tr><th>Normal time</th><td>${p.time} minutes</td></tr></table>`;
+ updatePaperLink();
+}
+function updatePaperLink(){
+ const p=curPaper();if(!p)return;const t=QB.clampInt($('pTime').value,1,600,p.time);
+ const href=`cbt.html?paper=${encodeURIComponent(p.slug)}&time=${t}`;$('pStart').href=href;$('pLink').textContent='Link: '+absLink(href);
+}
+/* ---------------- random ---------------- */
+function chip(name,value,label,checked){return `<label class="chip ${checked?'on':''}"><input type="checkbox" name="${name}" value="${esc(value)}" ${checked?'checked':''}> ${esc(label)}</label>`}
+function buildRandomForm(){
+ const examsInPool=new Set(INDEX.rows.map(r=>INDEX.exams[r[1]]));
+ $('rExams').innerHTML=QB.EXAMS.filter(e=>e.slug!=='others'&&examsInPool.has(e.slug)).map((e,i)=>chip('exam',e.slug,e.name,i===0)).join('');
+ $('rSubjects').innerHTML=QB.SUBJECTS.map(s=>`<label class="chip ${s!=='Biology'&&s!=='General'?'on':''}"><input type="checkbox" name="subj" value="${s}" ${s!=='Biology'&&s!=='General'?'checked':''}> ${s}</label><input type="number" id="n_${s}" min="1" max="300" value="10" aria-label="${s}: number of questions"><span class="avail" id="a_${s}"></span>`).join('');
+ $('rTypes').innerHTML=QB.TYPES.map(t=>chip('type',t,QB.TYPE_NAMES[t],true)).join('');
+ const years=[...new Set(INDEX.rows.map(r=>r[4]).filter(Boolean))].sort((a,b)=>a-b);
+ $('rY1').innerHTML=years.map(y=>`<option ${y===years[0]?'selected':''}>${y}</option>`).join('');
+ $('rY2').innerHTML=years.map(y=>`<option ${y===years[years.length-1]?'selected':''}>${y}</option>`).join('');
+ $('rSeed').value=QB.newSeed();
+ $('panelRandom').addEventListener('input',onRandomChange);$('panelRandom').addEventListener('change',onRandomChange);
+ $('rTime').addEventListener('input',()=>{timeTouched=true});
+ onRandomChange();
+}
+function newSeed(){$('rSeed').value=QB.newSeed();onRandomChange();}
+function readRandom(){
+ const checked=n=>[...document.querySelectorAll(`#panelRandom input[name="${n}"]:checked`)].map(i=>i.value);
+ const subjects=checked('subj');
+ return QB.parseRandomParams({exam:checked('exam').join(','),coaching:$('rCoaching').checked?'1':'0',subj:subjects.join(','),
+  n:subjects.map(s=>$('n_'+s).value).join(','),types:checked('type').join(','),y1:$('rY1').value,y2:$('rY2').value,seed:$('rSeed').value.trim(),time:$('rTime').value});
+}
+function onRandomChange(ev){
+ document.querySelectorAll('#panelRandom .chip').forEach(c=>c.classList.toggle('on',c.querySelector('input').checked));
+ const P=readRandom();const typesChecked=document.querySelectorAll('#panelRandom input[name="type"]:checked').length;
+ const av=QB.available(INDEX,P);let problems=[],total=0;
+ QB.SUBJECTS.forEach(s=>{const on=P.subjects.includes(s);const want=on?P.counts[P.subjects.indexOf(s)]:0;const a=av[s];$('n_'+s).disabled=!on;
+  const el=$('a_'+s);el.textContent=P.exams.length?`${a} available`:'';el.classList.toggle('short',on&&a<want);if(on){total+=Math.min(want,a);if(a<want)problems.push(`${s}: only ${a} available`);}});
+ const per=P.exams.length?P.exams.reduce((t,e)=>t+(MIN_PER_Q[e]||3),0)/P.exams.length:3;
+ const sugg=Math.max(5,Math.round(P.subjects.reduce((t,s,i)=>t+P.counts[i],0)*per/5)*5);
+ if(!timeTouched)$('rTime').value=sugg;$('rTimeNote').textContent=`Suggested: ${sugg} min (about ${per.toFixed(1)} min per question).`;
+ const P2=readRandom();
+ if(!P2.exams.length)problems.unshift('Choose at least one exam.');
+ if(!P2.subjects.length)problems.unshift('Choose at least one subject.');
+ if(!typesChecked)problems.unshift('Choose at least one question type.');
+ if(!P2.seed)problems.unshift('Enter a seed.');
+ const ok=P2.exams.length&&P2.subjects.length&&typesChecked&&P2.seed&&total>0;
+ $('rInfo').innerHTML=`<b>${total}</b> question${total===1?'':'s'} in ${P2.subjects.length} section${P2.subjects.length===1?'':'s'}, ${P2.time} minutes.${problems.length?`<br><span class="warn">${problems.map(esc).join('<br>')}</span>`:''}`;
+ const href='cbt.html?'+QB.randomQuery(P2);$('rStart').href=ok?href:'#';$('rStart').classList.toggle('disabled',!ok);$('rStart').setAttribute('aria-disabled',ok?'false':'true');$('rStart').style.opacity=ok?'':'0.45';
+ $('rLink').textContent=ok?'Link: '+absLink(href):'';
+}
+$('rStart').addEventListener('click',e=>{if($('rStart').getAttribute('aria-disabled')==='true')e.preventDefault();});
+$('pStart').addEventListener('click',e=>{if(!curPaper())e.preventDefault();});
+$('pExam').addEventListener('change',fillYear);$('pYear').addEventListener('change',fillPaper);$('pPaper').addEventListener('change',()=>showPaper(true));$('pTime').addEventListener('input',updatePaperLink);
+if(location.hash==='#random')showTab('random');
+fetch('data/papers.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{PAPERS=d.papers;fillExam();}).catch(e=>{$('pInfo').textContent='Could not load data/papers.json ('+e.message+').';});
+fetch('data/pool/index.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{INDEX=d;buildRandomForm();}).catch(e=>{$('rInfo').textContent='Could not load the question pool ('+e.message+').';});
+</script>
+</body>
+</html>

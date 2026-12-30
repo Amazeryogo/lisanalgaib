@@ -1,0 +1,1248 @@
+<!doctype html>
+<html lang="en"><link rel="stylesheet" href="https://lalten.github.io/lmweb/style/latinmodern-roman.css"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IAT 2026 | TCS iON-style assessment</title>
+
+
+
+<!--
+This component incorporates original work developed for the IAT Solvay mock commitee.
+Copyright © 2026. Reproduction without permission is not authorised,
+except where permitted by applicable authority.
+-->
+
+
+
+
+
+
+
+
+<style>
+:root{--tcs-navy:#233d5e;--tcs-blue:#3e5f91;--tcs-mid:#286090;--bg:#f3f5f8;--panel:#fff;--border:#cbd4df;--text:#202a36;--muted:#637286;--accent:#286090;--green:#25a56a;--red:#e74c3c;--purple:#8152a5;--shadow:0 1px 3px #152b4315}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Roboto,Arial,Helvetica,sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #6ab1ff;outline-offset:2px}
+.topbar{background:var(--tcs-navy);color:#fff;padding:10px 18px;display:flex;align-items:center;gap:16px;justify-content:space-between;box-shadow:0 2px 6px #0002}.brand{display:flex;align-items:center;gap:13px;min-width:0}.brand-mark{background:#fff;color:var(--tcs-navy);font-weight:800;border-radius:3px;padding:5px 8px;letter-spacing:.5px}.brand-title{font-size:17px;font-weight:700}.brand-sub{font-size:12px;opacity:.83}.top-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.top-actions button{border:1px solid #ffffff66;border-radius:4px;color:white;background:#ffffff12;padding:7px 10px}.timer{font-variant-numeric:tabular-nums;font-weight:700;background:#132c49;padding:7px 11px;border-radius:4px;min-width:94px;text-align:center}
+.examline{background:#fff;border-bottom:1px solid var(--border);padding:8px max(18px,calc((100% - 1440px)/2));display:flex;gap:22px;flex-wrap:wrap;color:#4d5e73;font-size:13px}.examline strong{color:#253c5a}.layout{max-width:1520px;margin:15px auto;padding:0 14px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;align-items:start}.main{min-width:0}.sectionbar{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 12px}.sectionbar button{background:#e5eaf0;color:#2d415a;border:1px solid #cbd4df;border-radius:4px;padding:9px 12px}.sectionbar button.active{background:var(--tcs-blue);border-color:var(--tcs-blue);color:#fff}.sectionbar small{opacity:.85}.infobar{background:#e9eef5;border:1px solid #d0dae7;border-radius:4px;padding:9px 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px;font-size:13px;color:#334b67}.card{background:var(--panel);border:1px solid var(--border);border-radius:5px;box-shadow:var(--shadow);min-height:360px}.qheader{background:#ffffff;border-bottom:1px solid var(--border);padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px}.qnumber{font-size:17px;font-weight:700;color:var(--tcs-navy)}.subject-pill{font-size:13px;color:#4f647e}.qbody{padding:18px}.stem{white-space:pre-wrap;font-size:16px;line-height:1.7;margin:0 0 17px}.stem p{margin:10px 0}.math-expression{font-size:21px;text-align:center;padding:14px;margin:12px auto 18px;border:1px solid #d4dce7;background:#fafbfd;border-radius:4px;width:fit-content;max-width:100%;min-width:260px}.math-expression sub{font-size:.7em}.vandermonde{display:flex;justify-content:center;margin:10px auto 18px}.vandermonde table{border-collapse:collapse;border-left:2px solid currentColor;border-right:2px solid currentColor;font-family:Cambria,Georgia,serif;font-size:21px}.vandermonde td{padding:2px 11px;text-align:center}.indicator-table{border-collapse:collapse;width:min(600px,100%);margin:10px 0 16px;background:var(--panel)}.indicator-table th,.indicator-table td{border:1px solid #9aa7b7;padding:7px 10px;text-align:left}.indicator-table th{background:#edf2f7}.figure-panel{border:1px solid #d0d8e3;background:#fafbfd;border-radius:4px;padding:12px;margin:12px 0 18px}.figure-title{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:#68788c;font-weight:700;margin-bottom:8px}.media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px}.choice-media{display:block;max-width:min(100%,520px);margin:8px 0 2px}.choice-media img{display:block;width:auto;height:auto;max-width:100%;max-height:440px;object-fit:contain;cursor:zoom-in}.inline-figure{margin:12px 0 18px;max-width:100%;overflow:hidden}.inline-figure img{display:block;max-width:100%;max-height:500px;width:auto;height:auto;object-fit:contain;margin:0 auto;cursor:zoom-in}.choice.image-option .option-text{min-width:0;overflow:hidden}.media-item{border:1px solid #d9e0e8;background:#fff;padding:8px;border-radius:4px;text-align:center;min-width:0}.media-item img{display:block;max-width:100%;max-height:410px;width:auto;height:auto;object-fit:contain;margin:auto;cursor:zoom-in}.media-label{font-weight:700;color:#304b6c;font-size:13px;margin-bottom:6px}.one-media img{max-width:100%;max-height:500px}.choices-title{font-size:13px;color:#607189;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:18px 0 8px}.choices{display:flex;flex-direction:column;gap:8px}.choice{display:grid;grid-template-columns:23px 28px minmax(0,1fr);align-items:center;gap:9px;min-height:48px;border:1px solid #d0d8e2;background:#fff;border-radius:4px;padding:10px 13px;cursor:pointer}.choice:hover{background:#f4f8fc;border-color:#9db0c7}.choice input{width:17px;height:17px;margin:0;accent-color:#286090}.choice .letter{font-weight:700;color:#2e4664}.choice .option-text{line-height:1.5}.choice.selected{border-color:#6c94c0;background:#eef5fc}.choice.image-option .option-text{color:#7d8b9b;font-style:italic}.navbuttons{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-top:12px}.navgroup{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid #c4ceda;border-radius:4px;padding:9px 12px;background:#fff;color:#263f5e}.btn.primary{background:var(--tcs-mid);color:#fff;border-color:var(--tcs-mid)}.btn.review{background:#8152a5;color:#fff;border-color:#8152a5}.btn.warn{background:#fff;border-color:#c75a54;color:#b23b34}.btn:disabled{opacity:.4;cursor:default}
+.side{position:sticky;top:10px;background:#fff;border:1px solid var(--border);border-radius:5px;box-shadow:var(--shadow);overflow:hidden}.sidehead{padding:12px 14px;background:#f8fafc;border-bottom:1px solid var(--border);font-weight:700;color:#263f5e}.sidebody{padding:12px}.candidate-line{font-size:12px;color:#65768a;margin-bottom:9px}.palette-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px 7px;margin:12px 0 15px}.palette-badge{height:33px;min-width:34px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;border:1px solid #c3ccd7;cursor:pointer;background:#fff;color:#34465b;position:relative}.palette-badge.not-visited{border-radius:3px;background:#fff}.palette-badge.not-answered{background:#e74c3c;color:#fff;border-color:#e74c3c;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%)}.palette-badge.answered{background:#27ae60;color:#fff;border-color:#27ae60;clip-path:polygon(50% 0,100% 24%,100% 100%,0 100%,0 24%)}.palette-badge.marked{border-radius:50%;background:#8152a5;color:#fff;border-color:#8152a5}.palette-badge.marked-answered{border-radius:50%;background:#8152a5;color:#fff;border-color:#8152a5}.palette-badge.marked-answered:after{content:'✓';position:absolute;bottom:-5px;right:-2px;font-size:12px;color:#1f9d55;background:#fff;border-radius:50%;line-height:12px}.palette-badge.current{outline:2px solid #183e69;outline-offset:2px}.legend{display:grid;grid-template-columns:1fr 1fr;gap:9px 5px;font-size:11px;color:#55677c}.legendrow{display:flex;gap:7px;align-items:center}.swatch{width:19px;height:18px;flex:none;border:1px solid #c3ccd7;background:#fff}.swatch.not-answered{background:#e74c3c;border-color:#e74c3c;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%)}.swatch.answered{background:#27ae60;border-color:#27ae60;clip-path:polygon(50% 0,100% 24%,100% 100%,0 100%,0 24%)}.swatch.marked{background:#8152a5;border-color:#8152a5;border-radius:50%}.swatch.marked-answered{background:#8152a5;border-color:#8152a5;border-radius:50%;position:relative}.swatch.marked-answered:after{content:'✓';color:#fff;font-size:13px}.side-divider{border:0;border-top:1px solid #e0e5eb;margin:14px 0}.response-counts{font-size:12px;line-height:1.9;color:#58697d}.response-counts b{color:#2c405a}.tiny{font-size:12px;color:#63758a}.side-actions{display:flex;flex-direction:column;gap:7px}.side-actions .btn{width:100%;font-size:13px}
+.modal{display:none;position:fixed;inset:0;z-index:30;background:#07111dcc;align-items:center;justify-content:center;padding:15px}.modal.open{display:flex}.modal-card{background:var(--panel);color:var(--text);max-width:480px;width:100%;border-radius:7px;padding:17px;box-shadow:0 18px 50px #0005}
+/* Instructions modal: fixed header/footer with an independently scrollable body */
+#instructionsModal .instructions-modal-card{
+  width:min(1080px,96vw);
+  max-width:1080px;
+  height:min(90vh,900px);
+  max-height:90vh;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  min-height:0;
+}
+#instructionsModal .instructions-modal-card>h2{
+  flex:none;
+  margin:0 0 12px;
+}
+#instructionsModal .instructions-modal-content{
+  flex:1 1 auto;
+  min-height:0;
+  overflow-y:auto;
+  overflow-x:auto;
+  overscroll-behavior:contain;
+  padding:4px 12px 18px 2px;
+  scrollbar-gutter:stable;
+}
+#instructionsModal .instructions-modal-content table{
+  max-width:100%;
+}
+#instructionsModal .instructions-modal-footer{
+  flex:none;
+  display:flex;
+  justify-content:flex-end;
+  padding-top:12px;
+  margin-top:8px;
+  border-top:1px solid var(--border);
+  background:var(--panel);
+}
+@media(max-width:700px){
+  #instructionsModal .instructions-modal-card{width:96vw;height:92vh;max-height:92vh;padding:13px}
+  #instructionsModal .instructions-modal-content{padding-right:5px}
+  #instructionsModal .preexam-table{font-size:12px}
+}.modal-card.results-card{max-width:1180px;max-height:92vh;overflow:auto}.modal-card h2{margin:0 0 10px;font-size:19px}.results-modal-card{width:min(1600px,calc(100vw - 30px));max-width:1600px;height:calc(100vh - 30px);max-height:calc(100vh - 30px);display:flex;flex-direction:column;overflow:hidden;min-height:0}.results-modal-content{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding-right:8px;scrollbar-gutter:stable}.feedback-embed{width:100%;height:720px;border:1px solid var(--border);border-radius:6px;background:#fff}.feedback-section{margin:22px 0 14px;padding-top:14px;border-top:1px solid var(--border)}.feedback-section h3{margin:0 0 6px}.result-summary{display:grid;grid-template-columns:repeat(5,minmax(100px,1fr));gap:8px;margin:12px 0 16px}.result-stat{border:1px solid var(--border);border-radius:5px;padding:10px;background:var(--bg)}.result-stat strong{display:block;font-size:22px;color:var(--tcs-navy);font-variant-numeric:tabular-nums}.result-stat span{font-size:12px;color:var(--muted)}.result-table-wrap{overflow:auto;max-height:48vh;border:1px solid var(--border);border-radius:5px}.result-table{border-collapse:collapse;width:100%;min-width:850px;font-size:12px}.result-table th,.result-table td{border-bottom:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}.result-table th{background:#edf2f7;position:sticky;top:0;z-index:1;color:#263f5e}.result-table tr.correct{background:#eff9f2}.result-table tr.incorrect{background:#fff2f1}.result-table tr.excluded{background:#f5f2fa}.result-table .mark{font-weight:700;white-space:nowrap}
+.result-table td.solution-note{font-family:Latin Modern Roman,Georgia,serif;font-size:14px;line-height:1.65;white-space:normal}.result-table td.solution-note sup,.result-table td.solution-note sub{font-size:.72em;line-height:0;position:relative;vertical-align:baseline}.result-table td.solution-note sup{top:-.5em}.result-table td.solution-note sub{bottom:-.2em}.result-table td.solution-note .root-value{font-size:.92em}
+.result-note{font-size:12px;color:var(--muted);margin:10px 0}.result-total{font-size:14px;font-weight:700;margin:8px 0 12px} @media(max-width:760px){.result-summary{grid-template-columns:repeat(2,minmax(110px,1fr))}.results-modal-card{width:calc(100vw - 30px);height:calc(100vh - 30px);max-height:calc(100vh - 30px);padding:12px}.results-modal-content{padding-right:3px}.feedback-embed{height:680px}}.modal-card p{margin:8px 0 15px}/* Full scientific calculator */
+.calc-overlay{align-items:center;justify-content:center;padding:14px;background:#0007}
+.calc-window{width:min(680px,96vw);background:#d8d8d8;border:2px solid #aaa;border-radius:5px;box-shadow:0 12px 38px #0006;color:#111;overflow:hidden;font-family:Arial,sans-serif}
+.calc-titlebar{height:56px;background:#4285ed;color:white;display:flex;align-items:center;padding:0 14px;gap:12px;font-size:23px}
+.calc-titlebar>span{flex:1}.calc-titlebar button{border:0;color:white;cursor:pointer}
+.calc-help{background:#59b9e7;padding:8px 22px;font-size:16px;font-weight:bold;border-radius:2px}
+.calc-min,.calc-close{background:transparent;font-size:34px;line-height:1;padding:0 5px}
+.calc-body{padding:14px 14px 18px}
+.calc-expression,.calc-display{display:block;width:100%;box-sizing:border-box;background:white;border:1px solid #aaa;border-radius:4px;box-shadow:0 2px 0 #aaa;color:#111;text-align:right;font-family:Arial,sans-serif}
+.calc-expression{height:42px;font-size:16px;padding:5px 9px;margin:8px 0 12px}
+.calc-display{height:43px;font-size:29px;padding:3px 8px;margin:0 0 13px}
+.calc-control-row{display:flex;align-items:center;gap:8px;margin-bottom:14px;min-height:36px}
+.calc-control-row label{display:flex;align-items:center;gap:4px;font-size:14px;white-space:nowrap}
+.calc-control-row input{accent-color:#1677df;width:20px;height:20px;margin:0}
+.calc-spacer{flex:1}
+.calc-key{min-width:0;height:36px;padding:3px 4px;border:1px solid #aaa;border-radius:6px;background:#f4f4f4;color:#222;font-size:16px;font-weight:600;box-shadow:0 2px 0 #aaa;cursor:pointer}
+.calc-key:hover{background:#fff}.calc-key:active{transform:translateY(1px);box-shadow:0 1px 0 #999}
+.calc-control-row .calc-key{width:54px;height:36px}
+.calc-control-row .calc-mod{width:52px;margin-right:4px}
+.calc-grid{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:9px 7px}
+.calc-grid .calc-key{height:36px;font-size:16px}
+.calc-grid .calc-back{grid-column:span 2;background:#e74c3c;color:white;border-color:#c43e32}
+.calc-grid .calc-clear,.calc-grid .calc-sign{background:#e74c3c;color:white;border-color:#c43e32}
+.calc-grid .calc-zero{grid-column:span 2}
+.calc-grid .calc-equals{grid-column:11;grid-row:5 / span 2;height:auto;background:#2dcc72;color:white;border-color:#24b764;font-size:24px}
+.calc-window.calc-minimized .calc-body,.calc-window.calc-minimized .calc-help-panel{display:none}.calc-help-panel{background:#f5f5f5;border-top:1px solid #bbb;padding:10px 14px;font-size:13px;line-height:1.5}
+@media(max-width:560px){.calc-titlebar{height:48px;font-size:18px}.calc-body{padding:9px}.calc-grid{gap:7px 4px}.calc-grid .calc-key{font-size:12px;height:34px}.calc-control-row{gap:4px}.calc-control-row .calc-key{width:37px;font-size:12px}.calc-control-row .calc-mod{width:38px}.calc-key{font-size:12px}} /* Copyright IATtards Mocking Committee */
+body.dark .calc-window{color:#111}.constant-modal-card{max-width:900px;max-height:90vh;overflow:auto}.constant-intro{font-size:13px;color:var(--muted);margin:0 0 12px}.constant-table-wrap{width:100%;overflow-x:auto}.constant-table{border-collapse:collapse;width:100%;min-width:650px;font-size:13px}.constant-table th,.constant-table td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}.constant-table th{background:#edf2f7;color:#263f5e;position:sticky;top:0}.constant-table td:nth-child(1){font-weight:700;white-space:nowrap}.constant-table td:nth-child(2){font-family:Consolas,monospace;white-space:nowrap}.constant-table .group-row td{background:#f3f6fa;color:#314d6c;font-weight:700}.constant-note{font-size:12px;color:var(--muted);margin-top:12px}.constant-modal-actions{display:flex;justify-content:flex-end;margin-top:14px}body.dark .constant-table th,body.dark .constant-table .group-row td{background:#29384b;color:#e5edf7} .calc-display{width:100%;padding:12px;text-align:right;border:1px solid var(--border);background:var(--bg);color:var(--text);border-radius:4px;font-size:23px;margin:10px 0;font-variant-numeric:tabular-nums}.calc-keys{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.calc-keys button{padding:11px 3px;background:#f7f9fb;border:1px solid var(--border);border-radius:4px;color:#263f5e}.calc-keys button.operator{background:#e5edf7}.calc-angle{padding:6px 8px;border:1px solid var(--border);border-radius:4px;background:#fff}.image-modal img{max-width:94vw;max-height:88vh;object-fit:contain;background:#fff;padding:8px;border-radius:3px}.image-modal{cursor:zoom-out}.footnote{margin-top:9px;font-size:12px;color:var(--muted)}
+body.dark{--bg:#141a22;--panel:#202936;--border:#3d495a;--text:#e8edf5;--muted:#a5b2c4;--accent:#79b8ff;--shadow:0 1px 4px #0003}body.dark .examline{background:#202936;border-color:#3d495a;color:#c0cddd}body.dark .examline strong,body.dark .qnumber,body.dark .sidehead{color:#e1eaf5}body.dark .qheader,body.dark .sidehead{background:#1c2633;border-color:#3d495a}body.dark .sectionbar button{background:#29384b;border-color:#3d495a;color:#ffffff}body.dark .sectionbar button.active{background:#315b91;color:white}body.dark .infobar{background:#1e2c3e;border-color:#3d495a;color:#d0dbea}body.dark .choice,body.dark .media-item,body.dark .figure-panel,body.dark .indicator-table,body.dark .calc-keys button{background:#202936;color:#e8edf5;border-color:#3d495a}body.dark .choice:hover,body.dark .choice.selected{background:#26394f}body.dark .math-expression{background:#202936;border-color:#3d495a}body.dark .figure-title,body.dark .choices-title,body.dark .candidate-line,body.dark .tiny,body.dark .legend,body.dark .response-counts{color:#b2bfd0}body.dark .btn{background:#29384b;color:#e5edf7;border-color:#4a5b70}body.dark .btn.primary{background:#315b91;color:white}body.dark .btn.review{background:#8152a5;color:white}body.dark .media-label{color:#c3d5ed}body.dark .indicator-table th{background:#29384b}body.dark .palette-badge.not-visited{background:#202936;color:#e8edf5;border-color:#697789}body.dark .swatch.not-visited{background:#202936;border-color:#697789}body.dark .modal-card{background:#202936;color:#e8edf5}body.dark .calc-angle{background:#29384b;color:#e8edf5;border-color:#4a5b70}
+@media(max-width:980px){.layout{grid-template-columns:minmax(0,1fr) 260px}.qbody{padding:14px}}@media(max-width:780px){.layout{grid-template-columns:1fr}.side{position:static;order:-1}.palette-grid{grid-template-columns:repeat(10,1fr)}.sidebody{padding:10px}.navbuttons{justify-content:flex-start}.sectionbar button{flex:1 1 auto}.topbar{align-items:flex-start}.brand-title{font-size:15px}}@media(max-width:480px){.topbar{padding:10px}.top-actions{width:100%}.examline{padding:8px 10px}.layout{padding:0 8px}.choice{grid-template-columns:20px 22px minmax(0,1fr);gap:7px;padding:9px}.qbody{padding:12px}.palette-grid{grid-template-columns:repeat(5,1fr)}}
+
+
+/* Two-stage TCS iON-style pre-exam flow */
+.preexam-screen{position:fixed;inset:0;z-index:1000;background:#fff;color:#222;display:none;font-family:Arial,Helvetica,sans-serif;overflow:auto}
+.preexam-screen.active{display:flex;flex-direction:column}
+.preexam-bluebar{height:58px;flex:none;background:#3d5b98;border-bottom:1px solid #294678}
+.preexam-layout{display:grid;grid-template-columns:minmax(0,1fr) 330px;flex:1;min-height:0}
+.preexam-main{display:flex;flex-direction:column;min-width:0;border-right:2px solid #333}
+.preexam-heading{background:#b9e6f2;color:#526d7b;font-size:22px;font-weight:700;padding:7px 10px;min-height:46px}
+.preexam-scroll{overflow:auto;padding:10px 28px 28px;flex:1;min-height:0;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.4}
+.preexam-language-top{text-align:right;font-size:16px;margin:0 0 38px}
+.preexam-language-top select,.preexam-declaration select{font:14px Arial,sans-serif;padding:3px 6px}
+.preexam-center-title{text-align:center;margin:0 0 38px;font-size:20px}
+.preexam-section-title{font-weight:bold;text-decoration:underline;margin:0 0 58px}
+.preexam-instruction-list{padding-left:30px;margin:0 0 24px}
+.preexam-instruction-list li{padding-left:2px;margin:0 0 3px}
+.preexam-legend{margin:42px 0 8px 54px;display:grid;gap:12px}
+.preexam-legend-row{display:flex;align-items:center;gap:10px;min-height:34px}
+.preexam-symbol{width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font:bold 17px Arial,sans-serif;flex:none;color:white;box-shadow:inset 0 1px 3px #fff8,0 1px 2px #0004}
+.preexam-symbol.nv{background:linear-gradient(#fff,#d6d6d6);color:#555;border:1px solid #aaa;border-radius:4px}
+.preexam-symbol.na{background:linear-gradient(#ff7b36,#d83208);clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%)}
+.preexam-symbol.ans{background:linear-gradient(#a4e85b,#48a51d);clip-path:polygon(50% 0,100% 24%,100% 100%,0 100%,0 24%)}
+.preexam-symbol.mark{background:linear-gradient(#b18ad2,#70439b);border-radius:50%}
+.preexam-symbol.markans{background:linear-gradient(#b18ad2,#70439b);border-radius:50%;position:relative}
+.preexam-symbol.markans:after{content:'✓';position:absolute;color:#2b9d39;font-size:15px;right:-4px;bottom:-4px;background:white;border-radius:50%;line-height:15px}
+.preexam-footer{height:88px;flex:none;border-top:1px solid #d7d7d7;display:flex;align-items:center;justify-content:flex-end;padding:12px 32px;background:#fff}
+.preexam-next{min-width:116px;padding:11px 22px;border:1px solid #c9c9c9;border-radius:2px;background:#fff;color:#222;font:bold 16px Arial,sans-serif}
+.preexam-next.primary{background:#65acd0;color:white;border-color:#65acd0}
+.preexam-next:disabled{opacity:.45;cursor:not-allowed}
+.preexam-side{background:#fff;display:flex;flex-direction:column;align-items:center;min-width:0}
+.preexam-side-cap{height:46px;background:#d5dadd;width:100%;flex:none}
+.preexam-avatar{margin-top:28px;width:112px;height:112px;border-radius:50%;background:linear-gradient(145deg,#dce8f2,#8da5bc);border:2px solid #8798a8;display:flex;align-items:center;justify-content:center;font-size:48px;color:#49617a}
+.preexam-candidate{font:bold 18px Arial,sans-serif;color:#526f91;margin-top:12px}
+.preexam-subtitle{text-align:center;font:bold 17px Arial,sans-serif;margin:6px 0 26px}
+.preexam-note{display:inline-block;background:#fff200;font:bold 16px Arial,sans-serif;padding:2px 5px;margin:0 0 25px}
+.preexam-info-block{font-family:Arial,sans-serif;font-size:16px;line-height:1.55;margin:0 auto 18px;max-width:850px}
+.preexam-info-block h3{font-size:17px;margin:22px 0 10px}
+.preexam-info-block ol{padding-left:25px;margin:0}
+.preexam-info-block li{margin:0 0 12px}
+.preexam-table{border-collapse:collapse;width:100%;font:15px Arial,sans-serif;margin:24px 0 8px}
+.preexam-table th,.preexam-table td{border:1px solid #555;padding:5px 8px;text-align:left;vertical-align:middle}
+.preexam-table th{font-weight:700}
+.preexam-table td.num{text-align:left}
+.preexam-declaration{border-top:1px solid #d6d6d6;padding:10px 16px 12px;font:13px Arial,sans-serif;flex:none}
+.preexam-declaration label{display:block;margin:5px 0;color:#222}
+.preexam-warning{color:red;margin:5px 0}
+.preexam-declare-check{display:flex!important;align-items:flex-start;gap:8px;line-height:1.35}
+.preexam-declare-check input{margin-top:3px;flex:none}
+.preexam-footer.split{justify-content:space-between}
+@media(max-width:760px){.preexam-layout{grid-template-columns:minmax(0,1fr)}.preexam-side{display:none}.preexam-scroll{padding:10px 16px 22px;font-size:16px}.preexam-legend{margin-left:12px}.preexam-table{font-size:12px}.preexam-table th,.preexam-table td{padding:4px}.preexam-declaration{font-size:12px}.preexam-footer{padding:10px 16px}} /* Copyright IATtards Mocking Committee */
+
+</style>
+<style id="reference-tcs-frame">
+:root{--ref-blue:#2f70b4;--ref-dark:#303030;--ref-active:#1685b9;--ref-pale:#e3f4fb;--ref-line:#c8c8c8;--ref-ink:#3d454d}
+html,body{height:100%;}body{margin:0;background:#fff;color:var(--ref-ink);font:15px/1.45 Roboto,Arial,Helvetica,sans-serif;overflow-x:hidden}
+.ref-bluebar{height:60px;background:var(--ref-blue);border-top:3px solid #164e83;border-bottom:1px solid #b9c9d9;display:flex;align-items:center;padding:0 28px;color:#fff}
+.ref-brand-pill{display:inline-flex;align-items:center;gap:10px;padding:6px 13px;background:#15558e;border:1px solid #0c477c;border-radius:4px;font-weight:700;box-shadow:inset 0 1px #ffffff30}
+.ref-brand-icon{font-size:22px;color:#f4b243;line-height:1}
+.ref-darkbar{height:35px;background:#303030;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 12px;gap:12px}
+.ref-exam-title{color:#f1e952;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ref-utility-nav{display:flex;align-items:center;gap:15px;min-width:0}
+.ref-tool{position:relative;border:0;background:transparent;color:#fff;display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:3px 2px;font-size:14px;font-weight:700;white-space:nowrap}
+.ref-tool:hover{color:#e7f4ff}.ref-tool:focus-visible{outline:2px solid #f4d35e;outline-offset:3px}
+.tool-symbol{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;font-weight:900;font-size:15px;line-height:1;flex:none}
+.info-symbol{background:#40a8ec;color:#fff;font-family:Arial,sans-serif;font-style:italic}.paper-symbol{background:#32b985;color:#fff;font-size:14px;border-radius:6px}
+.ref-tool svg{width:23px;height:23px;fill:none;stroke:#f2b34d;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ref-tool.icon-only{width:30px;height:30px;border-radius:4px}.ref-tool.icon-only:hover{background:#ffffff18}
+[data-tooltip]{position:relative} [data-tooltip]:hover::after,[data-tooltip]:focus-visible::after{content:attr(data-tooltip);position:absolute;z-index:80;left:50%;top:calc(100% + 8px);transform:translateX(-50%);background:#222;color:#fff;border:1px solid #666;border-radius:4px;padding:5px 8px;font-size:11px;font-weight:500;white-space:nowrap;box-shadow:0 2px 6px #0004;pointer-events:none}
+.ref-exam-shell{display:grid;grid-template-columns:minmax(0,1fr) 284px;min-height:calc(100vh - 95px);background:#fff}
+.ref-main-column{min-width:0;display:flex;flex-direction:column;border-right:1px solid #b8c2c9;background:#fff}
+.ref-paper-row{height:50px;flex:none;background:#eee;display:flex;align-items:center;padding:0 8px;border-bottom:1px solid #ddd}
+.ref-paper-label{background:#1685b9;color:#fff;font-weight:700;padding:8px 11px;min-width:280px;max-width:100%;border-right:2px solid #7abbd8}
+.ref-info-dot{display:inline-flex;align-items:center;justify-content:center;background:#54b5ec;color:#fff;font-size:13px;font-style:italic;font-weight:800;border-radius:50%;height:20px;width:20px;margin-left:3px;vertical-align:middle}
+.ref-section-heading{height:36px;flex:none;border-bottom:1px solid #d3d3d3;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:14px}
+.ref-time{font-size:16px;font-weight:400;color:#555;font-variant-numeric:tabular-nums}.ref-time b{font-weight:500;color:#333}
+.ref-subject-row{height:48px;flex:none;display:flex;align-items:center;gap:4px;padding:0 8px;background:#f5f5f5;border-bottom:1px solid #d0d0d0}
+.ref-chevron{width:24px;height:29px;border:1px solid #b8b8b8;background:#ddd;color:#333;font-size:11px;padding:0}
+#subjects.sectionbar{display:flex;align-items:center;gap:9px;margin:0;flex:1;min-width:0;overflow-x:auto;flex-wrap:nowrap}
+#subjects.sectionbar button{position:relative;background:#fff;color:#0875a9;border:1px solid #c7c7c7;border-radius:4px;padding:6px 10px;font-size:14px;font-weight:700;white-space:nowrap}
+#subjects.sectionbar button.active{background:#1685b9;border-color:#1685b9;color:#fff;box-shadow:0 1px 2px #0002}
+#subjects.sectionbar button small{display:none}
+#subjects.sectionbar button .ref-tab-info{display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center;border-radius:50%;background:#55b9ec;color:#fff;font-style:italic;margin-left:3px;font-size:13px}
+.ref-question-meta{min-height:38px;flex:none;display:flex;align-items:center;gap:14px;padding:5px 16px;background:#fff;border-bottom:1px solid #d5d5d5;color:#555;font-size:13px}
+.ref-hidden-meta{display:none}.ref-progress{margin-left:auto;color:#66727c;font-size:12px}.ref-marking{margin-left:auto;white-space:nowrap}.ref-marking b{color:#218a4c}.ref-marking i{font-style:normal;color:#777;margin:0 12px}
+.ref-blue-strip{height:36px;flex:none;background:linear-gradient(90deg,#2e79a8,#26658f);display:flex;align-items:center;justify-content:flex-end;padding:0 16px;color:#fff}
+.ref-language{font-size:12px;display:flex;align-items:center;gap:6px}.ref-language select{border:1px solid #bbb;border-radius:3px;background:#fff;color:#333;padding:3px 8px;font-size:12px}
+.ref-question-scroll{flex:1;min-height:400px;overflow:auto;padding:10px;background:#fff;scroll-behavior:smooth}
+/* Question stem, media, card, radio buttons, option letters and choice styling are unchanged from the uploaded exam. */
+
+
+
+
+
+
+
+.ref-main-footer{height:64px;flex:none;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 16px;background:#f1f1f1;border-top:1px solid #ccc}
+.ref-footer-left,.ref-footer-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ref-action-btn{min-height:42px;padding:8px 15px;border:1px solid #bcbcbc;border-radius:3px;background:#fff;color:#333;box-shadow:0 1px 3px #0002;font-size:14px}
+.ref-action-btn:hover{background:#f7f7f7}.ref-action-btn:disabled{opacity:.45;cursor:not-allowed}
+.ref-primary-btn{background:#1685b9;color:#fff;border-color:#0873a7;min-width:120px}.ref-primary-btn:hover{background:#0f75a6}
+.ref-side-column{min-width:0;background:#e4f4fb;display:flex;flex-direction:column;border-left:0;min-height:calc(100vh - 95px)}
+.ref-candidate-card{min-height:135px;background:#f8fbfd;border-bottom:1px solid #cbd3d9;display:flex;align-items:flex-start;gap:13px;padding:9px}
+.ref-avatar{width:97px;height:109px;flex:none;background:linear-gradient(135deg,#5597a7,#255e75);color:#d7e6ed;display:flex;align-items:center;justify-content:center;font-size:35px;font-weight:500}
+.ref-candidate-copy{display:flex;flex-direction:column;gap:5px;padding-top:4px;color:#35434e}.ref-candidate-copy strong{font-size:20px}.ref-candidate-copy span{font-size:12px;color:#687986}
+.ref-status-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 5px;padding:10px 8px 12px;background:#fff;border-bottom:1px solid #cbd3d9;min-height:145px;align-content:center}
+.ref-status-item{display:flex;align-items:center;gap:7px;min-width:0;font-size:11px;line-height:1.2;color:#303b44}
+.ref-status-count{width:31px;height:29px;flex:none;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;border:1px solid #bbb;background:#999}
+.ref-status-count.answered{background:#6cb52d;border-color:#50961d;clip-path:polygon(50% 0,100% 18%,100% 85%,50% 100%,0 85%,0 18%)}
+.ref-status-count.not-answered{background:#e65312;border-color:#b93e0e;clip-path:polygon(0 0,100% 0,100% 78%,50% 100%,0 78%)}
+.ref-status-count.not-visited{background:#eee;color:#333;border-radius:3px;border-color:#aaa}
+.ref-status-count.marked,.ref-status-count.marked-answered{background:#8050a4;border-color:#69418a;border-radius:50%}
+.ref-status-item.wide{grid-column:1 / -1;max-width:195px}
+.ref-side-subject{height:37px;flex:none;background:#267da7;color:#fff;font-weight:700;font-size:13px;padding:9px 12px}
+.ref-palette-caption{font-weight:700;text-align:center;font-size:12px;padding:7px 5px 0;color:#2f3d48}
+#palette.ref-palette-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px 7px;padding:9px 9px 14px;margin:0;align-content:start;overflow-y:auto;flex:1}
+.ref-palette-grid .palette-badge{width:100%;height:43px;min-width:0;font-size:15px;border-radius:3px}
+.ref-palette-grid .palette-badge.not-answered{background:#e65312;border-color:#c13c0c;clip-path:polygon(0 0,100% 0,100% 80%,50% 100%,0 80%)}
+.ref-palette-grid .palette-badge.answered{background:#6cb52d;border-color:#50961d;clip-path:polygon(50% 0,100% 18%,100% 100%,0 100%,0 18%)}
+.ref-palette-grid .palette-badge.not-visited{background:#eee;color:#333;border:1px solid #aaa}
+.ref-palette-grid .palette-badge.marked,.ref-palette-grid .palette-badge.marked-answered{background:#8050a4;border-color:#69418a}
+.ref-palette-grid .palette-badge.current{outline:2px solid #174d70;outline-offset:1px}
+.ref-side-footer{height:64px;flex:none;display:flex;align-items:center;justify-content:center;background:#f2f2f2;border-top:1px solid #c8c8c8;padding:8px}
+.ref-submit-btn{width:120px;min-height:42px;background:#1685b9;color:#fff;border:1px solid #0873a7;border-radius:3px;font-size:14px;box-shadow:0 1px 3px #0002}
+.ref-submit-btn:hover{background:#0f75a6}
+/* Calculator and modal controls get explicit hover labels too. */
+#calcKeys button{position:relative}#calcKeys button[title]:hover::after{content:attr(title);position:absolute;bottom:calc(100% + 5px);left:50%;transform:translateX(-50%);z-index:20;background:#202020;color:#fff;border-radius:3px;padding:4px 6px;font-size:10px;white-space:nowrap;pointer-events:none}
+body.dark .ref-main-column,body.dark .ref-question-scroll,body.dark .ref-question-scroll .card{background:#202936;color:#e8edf5}body.dark .ref-paper-row,body.dark .ref-section-heading,body.dark .ref-question-meta,body.dark .ref-main-footer{background:#273544;color:#e5edf5;border-color:#465468}body.dark .ref-section-heading,body.dark .ref-question-meta{color:#e5edf5}body.dark .ref-question-scroll .qheader{background:#1c2633;border-color:#465468}body.dark .ref-question-scroll .qnumber{color:#e5edf5}body.dark .ref-question-scroll .stem{color:#e8edf5}body.dark .ref-question-scroll .choice{background:#202936;color:#e5edf5}body.dark .ref-question-scroll .choice.selected{background:#26394f;border-color:#54799c}body.dark .ref-candidate-card,body.dark .ref-status-grid{background:#202936;color:#e5edf5;border-color:#465468}body.dark .ref-candidate-copy,body.dark .ref-status-item,body.dark .ref-palette-caption{color:#e5edf5}body.dark .ref-side-footer{background:#273544;border-color:#465468}body.dark .ref-action-btn{background:#29384b;color:#e5edf5;border-color:#506176}body.dark .ref-primary-btn,body.dark .ref-submit-btn{background:#315b91;color:#fff}
+@media(max-width:900px){.ref-exam-shell{grid-template-columns:minmax(0,1fr) 250px}.ref-side-column{min-height:calc(100vh - 95px)}.ref-avatar{width:75px;height:90px}.ref-candidate-copy strong{font-size:18px}.ref-status-grid{gap:7px 3px}.ref-status-item{font-size:10px}}
+@media(max-width:700px){.ref-bluebar{height:52px;padding:0 10px}.ref-darkbar{height:auto;min-height:40px;flex-wrap:wrap;padding:5px 9px}.ref-utility-nav{gap:9px;flex-wrap:wrap}.ref-tool.text-tool{font-size:12px}.ref-exam-shell{display:flex;flex-direction:column;min-height:0}.ref-side-column{order:2;min-height:0}.ref-candidate-card{min-height:90px}.ref-avatar{width:65px;height:70px}.ref-status-grid{min-height:0}.ref-question-scroll{min-height:450px}.ref-main-footer{height:auto;min-height:64px;flex-wrap:wrap}.ref-footer-left{gap:5px}.ref-action-btn{font-size:12px;padding:7px 9px}.ref-paper-label{min-width:0}.ref-marking{margin-left:0}.ref-question-meta{flex-wrap:wrap}.ref-progress{margin-left:0}}
+@media(max-width:430px){.ref-tool.text-tool span:last-child{display:none}.ref-subject-row{padding:0 4px}.ref-chevron{width:20px}.ref-action-btn.ref-prev-btn{display:none}.ref-footer-left{flex-wrap:wrap}}
+
+/* Fixed overlay action bars for the two pre-exam screens */
+.preexam-layout{height:calc(100% - 58px);flex:1;overflow:hidden}
+.preexam-main{position:relative;min-height:0;overflow:hidden}
+.preexam-scroll{padding-bottom:125px}
+.preexam-footer{position:absolute;left:0;right:0;bottom:0;z-index:5;box-shadow:0 -4px 12px #00000012}
+#preexamOverview .preexam-scroll{padding-bottom:285px}
+#preexamOverview .preexam-declaration{position:absolute;left:0;right:0;bottom:88px;z-index:4;max-height:190px;overflow:auto;background:#fff;box-shadow:0 -3px 10px #0000000d}
+@media(max-width:760px){.preexam-layout{height:calc(100% - 58px)}#preexamOverview .preexam-declaration{max-height:210px;padding:8px 12px}.preexam-footer{height:76px;padding:8px 12px}.preexam-scroll{padding-bottom:105px}#preexamOverview .preexam-scroll{padding-bottom:300px}}
+/* Question scrolling and navigation controls: separate rails, no overlapping */
+.ref-exam-shell{height:calc(100vh - 95px);min-height:0}
+.ref-main-column{height:100%;min-height:0;overflow:hidden}
+.ref-question-scroll{min-height:0;flex:1 1 auto;padding:10px 10px 18px}
+ .question-jump-rail{flex:none;display:flex;align-items:center;justify-content:flex-end;padding:3px 8px;background:#fff;border-bottom:1px solid #d5d5d5;min-height:40px}
+.question-jump-rail.bottom{border-top:1px solid #d5d5d5;border-bottom:0}
+.question-jump-controls{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin:0}
+.question-jump-controls button{width:36px;height:36px;border:0;border-radius:50%;background:transparent;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+.question-jump-controls button img{width:25px;height:25px;object-fit:contain;display:block}
+.question-jump-controls button:hover{filter:brightness(1.08)}
+.question-jump-controls button:focus-visible{outline:2px solid #368bd1;outline-offset:2px}
+.inline-question-down{position:sticky;top:-13px;z-index:3;display:flex;justify-content:flex-end;align-items:center;height:30px;padding:2px 3px;background-color: transparent;}
+.inline-question-down button{width:25px;height:25px;border:0;background:transparent;padding: 1px;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow: 3px;}
+.inline-question-down img{width:25px;height:25px;object-fit:contain;display:block}
+.ref-main-footer{position:sticky;bottom:0;z-index:10;flex:none;min-height:64px;height:auto;box-shadow:0 -2px 8px #0001}
+.ref-main-footer .ref-footer-left{flex-wrap:wrap}
+body.dark .question-jump-rail{background:#273544;color:#e5edf5;border-color:#465468}
+body.dark .question-jump-controls button{background:transparent}
+@media(max-width:700px){.ref-exam-shell{height:auto;min-height:calc(100vh - 95px)}.ref-main-column{height:auto;min-height:0}.ref-question-scroll{min-height:450px}.ref-main-footer{position:sticky;bottom:0}}
+
+.question-equation{display:block;text-align:center;margin:12px auto 14px;padding:2px 0;max-width:100%;overflow-x:auto;overflow-y:hidden;font-size:1.08em}
+.question-equation mjx-container[display="true"]{margin:.35em auto!important}
+.question-equation+p{margin-top:8px}
+.latex-question {font-family: "Latin Modern Roman", serif; font-size: 19px; font-weight: 500;}
+.option-text {font-family: "Latin Modern Roman", serif; font-size: 19px; font-weight: 500;}
+#calc-titlebar {
+    cursor: grab;
+    user-select: none;
+}
+
+#calc-titlebar:active {
+    cursor: grabbing;
+}
+</style>
+
+
+<style id="simulation-mode-styles">
+.sim-mode-choice{margin:12px 0 18px;padding:12px 14px;border:1px solid #c8c8c8;border-radius:5px;background:#f8fbfd}
+.sim-mode-choice legend{font-weight:700;padding:0 5px}
+.sim-mode-choice label{display:block;margin:8px 0;cursor:pointer}
+.sim-mode-choice input{margin-right:8px}
+.sim-mode-choice small{display:block;color:#53616c;margin-top:8px}
+#simTransitionOverlay{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(25,35,45,.12);z-index:99999;pointer-events:all}
+#simTransitionOverlay.active{display:flex}
+#simTransitionOverlay .sim-loading-box{background:#fff;color:#303030;border:1px solid #c8c8c8;border-radius:5px;padding:12px 22px;box-shadow:0 2px 10px #0002;font:16px Arial,sans-serif}
+</style>
+
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['\\(', '\\)']],
+    displayMath: [['\\[', '\\]']],
+    packages: {'[+]': ['ams']},
+    processEscapes: true
+  },
+  options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
+  chtml: { scale: 1.0 }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+
+<style id="solutions-rendering-and-dropdown-scope">
+/* Keep the language selectors in both pre-exam screens and the exam header native and undecorated. */
+#preexamInstructions select,
+#preexamOverview select,
+.ref-language select {
+  all: revert !important;
+}
+/* The only decorated dropdown is the post-submission solution/results filter. */
+#summaryModal .result-controls {
+  display:flex; align-items:center; flex-wrap:wrap; gap:9px;
+  margin:12px 0 14px; padding:10px 12px;
+  background:#f5f8fc; border:1px solid #d5deea; border-radius:7px;
+}
+#summaryModal .result-controls label { color:#344b66; font-weight:700; }
+#summaryModal .result-controls select {
+  appearance:none; -webkit-appearance:none;
+  min-width:205px; max-width:100%;
+  padding:9px 38px 9px 12px;
+  border:1px solid #aebed0; border-radius:7px;
+  color:#233d5e; background-color:#fff;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3.5 5.75 4.5 4.5 4.5-4.5' fill='none' stroke='%233e5f91' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:right 12px center;
+  box-shadow:0 1px 2px #152b4310; cursor:pointer;
+  font:600 13px/1.3 Roboto,Arial,sans-serif;
+}
+#summaryModal .result-controls select:hover { border-color:#6686ac; }
+#summaryModal .result-controls select:focus-visible { outline:3px solid #8fc4f3; outline-offset:2px; }
+body.dark #summaryModal .result-controls { background:#1c2a3a; border-color:#40536b; }
+body.dark #summaryModal .result-controls label { color:#dce8f6; }
+body.dark #summaryModal .result-controls select {
+  color:#e7eef8; background-color:#26384d; border-color:#526984;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m3.5 5.75 4.5 4.5 4.5-4.5' fill='none' stroke='%23d8e8fa' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+/* Post-exam solution typography. */
+.result-table td.solution-note { min-width:390px; max-width:650px; }
+.solution-note-box, .review-note-box { margin-top:20px; padding:16px 18px; border:1px solid #cbd8e6; border-left:4px solid #3e6f9f; border-radius:5px; background:#f8fafc; font-family:"Latin Modern Roman",Georgia,serif; font-size:15px; line-height:1.68; }
+.solution-note-box > b, .review-note-box > b { display:block; margin-bottom:8px; color:#233d5e; font:700 14px Roboto,Arial,sans-serif; }
+.solution-content { font-family:"Latin Modern Roman",Georgia,serif; font-size:14px; line-height:1.62; color:inherit; overflow-wrap:anywhere; }
+.solution-content p { margin:6px 0 9px; }
+.solution-content p:first-child { margin-top:0; }
+.solution-content p:last-child { margin-bottom:0; }
+.solution-content ul { margin:6px 0 10px 22px; padding:0; }
+.solution-content li { margin:3px 0; }
+.solution-credit { color:#687a90; font:italic 11px Roboto,Arial,sans-serif; white-space:nowrap; }
+.solution-equation { margin:8px 0 11px; padding:2px 2px; text-align:center; overflow-x:auto; overflow-y:hidden; }
+.solution-equation mjx-container[display="true"] { margin:.45em 0 !important; max-width:100%; }
+.solution-options { margin:5px 0 10px 12px; }
+.solution-table { width:100%; border-collapse:collapse; margin:8px 0 12px; font-size:13px; }
+.solution-table th,.solution-table td { border:1px solid #aebdce; padding:6px 9px; text-align:left; }
+.solution-table th { background:#edf3f8; color:#284462; }
+body.dark .solution-note-box, body.dark .review-note-box { background:#1b2735; border-color:#4b6179; border-left-color:#6598c7; }
+body.dark .solution-note-box > b, body.dark .review-note-box > b { color:#e5edf7; }
+body.dark .solution-table th { background:#29384b; color:#e2ecf8; }
+body.dark .solution-table td { border-color:#506176; }
+@media(max-width:760px) {
+  #summaryModal .result-controls { align-items:stretch; }
+  #summaryModal .result-controls select { width:100%; }
+  .solution-note-box, .review-note-box { padding:12px; }
+  .result-table td.solution-note { min-width:300px; }
+}
+</style>
+
+
+<style id="question-latex-typesetting">
+/* MathJax styling for question stems and answer options only. */
+.latex-question mjx-container { color: inherit; }
+.latex-question mjx-container[display="true"] {
+  display:block; max-width:100%; overflow-x:auto; overflow-y:hidden;
+  margin:10px auto !important; padding:3px 0;
+}
+.choice .option-text { overflow-wrap:anywhere; }
+.choice .option-text mjx-container { max-width:100%; }
+.choice .option-text mjx-container[display="true"] {
+  display:inline-block; max-width:100%; margin:2px 0 !important;
+}
+@media(max-width:560px) {
+  .latex-question mjx-container[display="true"] { text-align:left; }
+  .choice .option-text { min-width:0; }
+}
+
+/* Q22 Chemistry: keep long molecular expressions inside option bounds. */
+.q22-card .choice { align-items:start; grid-template-columns:23px 28px minmax(0,1fr); }
+.q22-card .choice .option-text { min-width:0; max-width:100%; font-size:16px; overflow-x:auto; overflow-y:visible; padding-bottom:3px; }
+.q22-card .choice .option-text mjx-container { max-width:100%; overflow-x:auto; overflow-y:visible; vertical-align:middle; }
+.q22-card .choice .option-text mjx-container[display="true"] { display:block; text-align:left; margin:3px 0 !important; }
+.q22-card .choice .option-text img { max-width:100%; height:auto; object-fit:contain; }
+</style>
+
+</head><body>
+
+</section>
+<!-- Pre-examination Screen 1: general platform instructions -->
+<section id="preexamInstructions" class="preexam-screen active" aria-label="General instructions">
+ <div class="preexam-bluebar"></div>
+ <div class="preexam-layout">
+  <main class="preexam-main">
+   <div class="preexam-heading">Instructions</div>
+   <div class="preexam-scroll">
+    <div class="preexam-language-top">View in : <select aria-label="Instruction language"><option>English</option></select></div>
+    <fieldset class="sim-mode-choice">
+      <legend>Interface Behaviour</legend>
+      <label><input type="radio" name="interfaceMode" value="normal" checked autocomplete="off"> Normal Mode</label>
+      <label><input type="radio" name="interfaceMode" value="simulation" autocomplete="off" > TCS iON Simulation Mode</label>
+      <small>Simulation adds randomly varied brief transition delays.</small>
+    </fieldset>
+    <p class="preexam-center-title">Please read the instructions carefully</p>
+    <h4 class="preexam-section-title">General Instructions:</h4>
+    <ol class="preexam-instruction-list">
+     <li>The examination is a computer-based test. Use the question palette to move between questions.</li>
+     <li>Select one option for each multiple-choice question. Your selected response is saved when you choose <b>Save &amp; Next</b>.</li>
+     <li>The Question Palette on the right side of the screen shows the status of each question using the following symbols:</li>
+    
+    <div class="preexam-legend">
+     <div class="preexam-legend-row"><span class="preexam-symbol nv">1</span><span>You have not visited the question yet.</span></div>
+     <div class="preexam-legend-row"><span class="preexam-symbol na">2</span><span>You have visited but have not answered the question.</span></div>
+     <div class="preexam-legend-row"><span class="preexam-symbol ans">3</span><span>You have answered the question.</span></div>
+     <div class="preexam-legend-row"><span class="preexam-symbol mark">4</span><span>You have NOT answered the question, but have marked it for review.</span></div>
+     <div class="preexam-legend-row"><span class="preexam-symbol markans">5</span><span>You have answered and marked the question for review.</span></div>
+    </div>
+    <li>You can click on the ">" arrow which appears to the left of question palette to collapse the question palette thereby maximizing the question window. To view the question palette again, you can click on "< " which appears on the right side of question window.</li>
+    <li>You can click on your "Profile" image on top right corner of your screen to change the language during the exam for entire question paper. On clicking of Profile image you will get a drop-down to change the question content to the desired language. (In this mock this is not available)</li>
+    <li>You can click on The Downward facing arrow to navigate to the bottom and Upward facing arrow to navigate to the top of the question area, without scrolling.</li>
+    <li>
+        <h4>How to navigate:</h4>
+        <ol type="a">
+          <li><b>Save &amp; Next:</b> Saves your selected answer and moves to the next question.</li>
+          <li><b>Clear Response:</b> Removes the selected answer for the current question.</li>
+          <li><b>Mark for Review &amp; Next:</b> Marks the current question for review and moves forward. An answered question marked for review remains eligible for evaluation.</li>
+          <li>You can use the subject tabs and question palette to move between sections and questions.</li>
+        </ol>
+    </li>  
+    <li> <h4> For answering a multiple choice type question:</h4>
+        <ol type="a">
+        <li>To select your answer, click on the button of one of the options</li>
+        <li>To deselect your chosen answer, click on the button of the chosen option again or click on the Clear Response button</li>
+        <li>To change your chosen answer, click on the button of another option</li>
+        <li>To save your answer, you MUST click on the Save & Next button</li>
+        <li>To mark the question for review, click on the Mark for Review & Next button.</li>
+        To change your answer to a question that has already been answered, first select that question for answering and then follow the procedure for answering that type of question.
+        </ol>
+    </li> 
+    <li><h4>Procedure for answering a multiple choice type question:</h4>
+
+      <ol type="i">
+        <li>To select your answer, click on the button of one of the options</li>
+        <li>To deselect your chosen answer, click on the button of the chosen option again or click on the Clear Response button</li>
+        <li>To change your chosen answer, click on the button of another option</li>
+        <li>To save your answer, you MUST click on the Save & Next button</li>
+        <li>To mark the question for review, click on the Mark for Review & Next button.</li>
+
+        <p>To change your answer to a question that has already been answered, first select that question for answering and then follow the procedure for answering that type of question.</p>
+      </ol>
+      </li>
+    </ol>
+   </div>
+   <footer class="preexam-footer"><button class="preexam-next" type="button">Next&nbsp; ❯</button></footer>
+  </main>
+  <aside class="preexam-side"><div class="preexam-side-cap"></div><div class="preexam-avatar" aria-hidden="true">♙</div><div class="preexam-candidate">Candidate</div></aside>
+ </div>
+</section>
+<!-- Pre-examination Screen 2: paper structure and declaration -->
+<section id="preexamOverview" class="preexam-screen" aria-label="Examination details and declaration">
+ <div class="preexam-bluebar"></div>
+ <div class="preexam-layout">
+  <main class="preexam-main">
+   <div class="preexam-heading">Other Important Instructions</div>
+   <div class="preexam-scroll">
+    <div class="preexam-language-top">View in : <select aria-label="Instruction language"><option>English</option><option disabled>Hindi(Not available)</option></select></div>
+    <div class="preexam-subtitle">ENGLISH INSTRUCTIONS</div>
+    <div class="preexam-note">"NOTE: THIS MOCK TEST IS ONLY FOR PRACTICE PURPOSE."</div>
+    <div class="preexam-info-block">
+     <h3>About the Question Paper:</h3>
+     <ol>
+      <li>The Computer Based Test (CBT) contains <b id="overviewQuestionCount">60</b> multiple-choice questions, divided into subject-wise sections.</li>     </ol>
+     <table style="width: 100%; border-collapse: collapse; font-family: Arial, sans-serif;font-size: 16px;color: #222;">
+      <tbody id="overviewSections" hidden style="display: none;"></tbody>
+    <thead>
+    
+        <tr>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">S.No</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Section Name</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Number of Questions</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Marks per Question</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Total Marks</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Negative Marks</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Duration</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="border: 1px solid #555; padding: 8px;">1</td>
+            <td style="border: 1px solid #555; padding: 8px;">Physics</td>
+            <td style="border: 1px solid #555; padding: 8px;">15</td>
+            <td style="border: 1px solid #555; padding: 8px;">+4</td>
+            <td style="border: 1px solid #555; padding: 8px;">60</td>
+            <td style="border: 1px solid #555; padding: 8px;">−1</td>
+            <td rowspan="4" style="border: 1px solid #555; padding: 8px; text-align: center; vertical-align: middle;">180 minutes</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid #555; padding: 8px;">2</td>
+            <td style="border: 1px solid #555; padding: 8px;">Chemistry</td>
+            <td style="border: 1px solid #555; padding: 8px;">15</td>
+            <td style="border: 1px solid #555; padding: 8px;">+4</td>
+            <td style="border: 1px solid #555; padding: 8px;">60</td>
+            <td style="border: 1px solid #555; padding: 8px;">−1</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid #555; padding: 8px;">3</td>
+            <td style="border: 1px solid #555; padding: 8px;">Mathematics</td>
+            <td style="border: 1px solid #555; padding: 8px;">15</td>
+            <td style="border: 1px solid #555; padding: 8px;">+4</td>
+            <td style="border: 1px solid #555; padding: 8px;">60</td>
+            <td style="border: 1px solid #555; padding: 8px;">−1</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid #555; padding: 8px;">4</td>
+            <td style="border: 1px solid #555; padding: 8px;">Biology</td>
+            <td style="border: 1px solid #555; padding: 8px;">15</td>
+            <td style="border: 1px solid #555; padding: 8px;">+4</td>
+            <td style="border: 1px solid #555; padding: 8px;">60</td>
+            <td style="border: 1px solid #555; padding: 8px;">−1</td>
+        </tr>
+   
+      </tbody>
+     </table>
+     <p><b>Marking scheme:</b> +4 for each correct answer, 0 for an unanswered question and −1 for each incorrect answer.</p>
+     <p><b>Duration:</b> 180 minutes (3 hours). The countdown begins only after you select “I am ready to begin”. The test will submit automatically when the timer reaches zero.</p>
+     <p><b>Navigation:</b> You may move between questions and sections using the question palette and navigation controls. Your responses and review marks are retained as you navigate.</p>
+     <p>Maximum marks ARE 240. If a question is (1.) Dropped, +4 will be added to everyone's score, and if all options are incorrect (INC OPT), question will be excluded from marking.</p>
+     <p>The total marks obtained by a candidate out of 240 will be shown in the result summary.</p>
+     <p>The countdown timer at the top, right-hand side of the screen will display the remaining time available for you to complete the examination.</p>
+     <p>PwD candidates eligible for extra time may leave the exam hall anytime between 180 and 240 minutes. Others will be required to finish and leave after 180 minutes. No one will be allowed to leave before 180 minutes.</p>
+     <p>All the exam halls are under video surveillance, and all your activities are closely monitored. You are therefore cautioned not to indulge in any unfair activities. Such activities would lead to the cancellation of your candidature.</p>
+     <p>Questions which are "Answered" and those that are "Answered and Marked for Review" will be considered for evaluation.</p>
+     <h2 align="center">ALL THE BEST</h2>
+     <marquee><p align="center" style="user-select: none;font-style: oblique;align-content: center;color: lch(50.73% 49.96 150.67 / 0.454); font-size: larger;">Copyright IATtards Mocking Committee</p></marquee>
+    </div>
+   </div>
+   <div class="preexam-declaration">
+    <label>Choose your default language : <select id="preexamLanguage" name="choice" required><option value="" disabled selected hidden>--Select--</option><option value="English">English</option><option value="Hindi" disabled>Hindi(NOT AVAILABLE)</option></select></label>
+    <p class="preexam-warning">Please note all questions will appear in your selected default language. This language can be changed for a particular question later on.</p>
+    <label class="preexam-declare-check"><input id="preexamAgree" type="checkbox"><span>I have read and understood the instructions. All computer hardware allotted to me are in proper working condition. I declare that I am not in possession of / not wearing / not carrying any prohibited
+gadget like mobile phone, bluetooth devices etc. /any prohibited material with me into the Examination Hall.I agree that in case of not adhering to the instructions, I shall be liable to be debarred from this
+Test and/or to disciplinary action, which may include ban from future Tests / Examinations</span></label>
+   
+  </div>
+   <footer class="preexam-footer split"><button class="preexam-next" type="button">❮&nbsp; Previous</button><button id="beginExamButton" class="preexam-next primary" type="button" disabled>I am ready to begin</button></footer>
+  </main>
+  <aside class="preexam-side"><div class="preexam-side-cap"></div><div class="preexam-avatar" aria-hidden="true">♙</div><div class="preexam-candidate">Candidate</div></aside>
+ </div>
+</section>
+
+<header class="ref-bluebar">
+  <div class="ref-brand-pill"><span class="ref-brand-icon" aria-hidden="true">▤</span><span>IAT 2026</span></div>
+</header>
+<div class="ref-darkbar">
+  <div class="ref-exam-title">IAT 2026</div>
+  <div class="ref-utility-nav">
+    <button class="ref-tool text-tool" type="button" onclick="showInstructions()" title="View Instructions" data-tooltip="View Instructions"><span class="tool-symbol info-symbol" aria-hidden="true">i</span><span>View Instructions</span></button>
+    <button class="ref-tool text-tool" type="button" onclick="scrollToQuestionPaper()" title="Question Paper" data-tooltip="Question Paper"><span class="tool-symbol paper-symbol" aria-hidden="true">▤</span><span>Question Paper</span></button>
+    <button class="ref-tool icon-only" type="button" onclick="toggleCalc()" title="Scientific Calculator" data-tooltip="Scientific Calculator" aria-label="Scientific Calculator"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><rect x="8" y="5.5" width="8" height="3.5" rx=".5"/><path d="M8 12h2m4 0h2M8 15.5h2m4 0h2M8 19h2m4 0h2"/></svg></button>
+    <button class="ref-tool icon-only" type="button" onclick="toggleConstants()" title="Scientific Constants" data-tooltip="Scientific Constants" aria-label="Scientific Constants"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16M7 4l3 16m7-16-3 16M5.5 12h13"/><path d="M8.2 9h7.6M8.8 15h6.4"/></svg></button>
+    <button class="ref-tool icon-only" type="button" onclick="document.body.classList.toggle('dark')" title="Toggle Dark Mode" data-tooltip="Toggle Dark Mode" aria-label="Toggle Dark Mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 15.2A8 8 0 0 1 8.8 4.5 8.5 8.5 0 1 0 19.5 15.2Z"/></svg></button>
+    <button class="ref-tool icon-only" type="button" onclick="exportAnswers()" title="Export Responses (CSV)" data-tooltip="Export Responses (CSV)" aria-label="Export Responses CSV"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3"/></svg></button>
+  </div>
+</div>
+<div class="ref-exam-shell">
+  <main class="ref-main-column">
+    <div class="ref-paper-row"><div class="ref-paper-label">IAT 2026<span class="ref-info-dot" title="Examination information" data-tooltip="Examination information">i</span></div></div>
+    <div class="ref-section-heading"><strong>Sections</strong><div class="ref-time"><span>Time Left:</span> <b id="timer">03:00:00</b></div></div>
+    <div class="ref-subject-row">
+      <button class="ref-chevron" type="button" onclick="stepSubject(-1)" title="Previous Section" data-tooltip="Previous Section" aria-label="Previous Section">◀</button>
+      <nav id="subjects" class="sectionbar" aria-label="Subject sections"></nav>
+      <button class="ref-chevron" type="button" onclick="stepSubject(1)" title="Next Section" data-tooltip="Next Section" aria-label="Next Section">▶</button>
+    </div>
+    <div class="ref-question-meta">
+      <span>Question Type: MCQ</span>
+      <span id="sectionLabel" class="ref-hidden-meta">Physics</span>
+      <span id="progress" class="ref-progress">Question 1 of 60</span>
+      <span class="ref-marking">Marks for correct answer: <b>4</b> <i>|</i> Negative Marks: <b>-1</b></span>
+      <span id="responseLabel" class="ref-hidden-meta">Not Answered</span>
+    </div>
+    <div class="ref-blue-strip"><span class="ref-strip-spacer"></span><label class="ref-language">View in : <select aria-label="Display language" title="Display language"><option>English</option></select></label></div>
+    <section id="questionScroll" class="ref-question-scroll" aria-label="Question paper">
+      <div id="question"></div>
+    </section>
+    <div class="question-jump-rail bottom" aria-label="Scroll up control">
+      <div class="question-jump-controls"><button type="button" onclick="jumpQuestionScroll('top')" title="Scroll up to question start" aria-label="Scroll up"><img alt="" src="data:image/png;base64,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"/></button></div>
+    </div>
+    <footer class="ref-main-footer">
+      <div class="ref-footer-left">
+        <button class="ref-action-btn" onclick="markAndNext()" title="Mark for Review & Next" data-tooltip="Mark for Review & Next">Mark for Review &amp; Next</button>
+        <button class="ref-action-btn" onclick="clearAns()" title="Clear Response" data-tooltip="Clear Response">Clear Response</button>
+        <button id="prev" class="ref-action-btn ref-prev-btn" onclick="prevQ()" title="Previous Question" data-tooltip="Previous Question">‹ Previous</button>
+      </div>
+      <div class="ref-footer-right"><button id="next" class="ref-action-btn ref-primary-btn" onclick="nextQ()" title="Save & Next" data-tooltip="Save & Next">Save &amp; Next</button></div>
+    </footer>
+  </main>
+  <aside class="ref-side-column">
+    <div class="ref-candidate-card">
+      <div class="ref-avatar" aria-hidden="true">C</div>
+      <div class="ref-candidate-copy"><strong>Candidate</strong><span>Practice Session</span></div>
+    </div>
+    <div id="responseCounts" class="ref-status-grid" aria-live="polite"></div>
+    <div class="ref-side-subject" id="paletteHeading">Physics</div>
+    <div class="ref-palette-caption">Choose a Question</div>
+    <div id="palette" class="palette-grid ref-palette-grid"></div>
+    <div class="ref-side-footer"><button class="ref-submit-btn" onclick="finishTest()" title="Submit and Evaluate" data-tooltip="Submit and Evaluate">Submit</button></div>
+  </aside>
+</div>
+<div class="modal calc-overlay" id="calcModal" onclick="if(event.target===this)toggleCalc()">
+  <div id="calc-window" class="calc-window" role="dialog" aria-modal="true" aria-label="Scientific Calculator">
+    <div id="calc-titlebar" class="calc-titlebar"><span>Scientific Calculator</span><button class="calc-help" type="button" onclick="toggleCalcHelp()">Help</button><button class="calc-min" type="button" title="Minimize" aria-label="Minimize" onclick="minimizeCalc()">—</button><button class="calc-close" type="button" title="Close" aria-label="Close" onclick="toggleCalc()">×</button></div>
+    <div class="calc-body">
+      <input id="calcExpression" class="calc-expression" aria-label="Expression" readonly>
+      <input id="calcDisplay" class="calc-display" value="0" readonly aria-label="Calculator display">
+      <div class="calc-control-row">
+        <button type="button" class="calc-key calc-mod" onclick="calcKey('mod')" title="Modulo">mod</button>
+        <label><input type="radio" name="calcAngle" value="DEG" checked onchange="setCalcAngle(this.value)"> Deg</label>
+        <label><input type="radio" name="calcAngle" value="RAD" onchange="setCalcAngle(this.value)"> Rad</label>
+        <span class="calc-spacer"></span>
+        <button class="calc-key memory" onclick="calcMemory('MC')" title="Memory Clear">MC</button><button class="calc-key memory" onclick="calcMemory('MR')" title="Memory Recall">MR</button><button class="calc-key memory" onclick="calcMemory('MS')" title="Memory Store">MS</button><button class="calc-key memory" onclick="calcMemory('M+')" title="Memory Add">M+</button><button class="calc-key memory" onclick="calcMemory('M-')" title="Memory Subtract">M-</button>
+      </div>
+      <div class="calc-grid" id="calcKeys">
+        <button class="calc-key" data-k="sinh">sinh</button><button class="calc-key" data-k="cosh">cosh</button><button class="calc-key" data-k="tanh">tanh</button><button class="calc-key" data-k="exp">Exp</button><button class="calc-key" data-k="(">(</button><button class="calc-key" data-k=")">)</button><button class="calc-key calc-back" data-k="⌫">←</button><button class="calc-key calc-clear" data-k="C">C</button><button class="calc-key calc-sign" data-k="+/-">+/-</button><button class="calc-key" data-k="sqrt">√</button>
+        <button class="calc-key" data-k="asinh">sinh⁻¹</button><button class="calc-key" data-k="acosh">cosh⁻¹</button><button class="calc-key" data-k="atanh">tanh⁻¹</button><button class="calc-key" data-k="log2">log₂x</button><button class="calc-key" data-k="ln">ln</button><button class="calc-key" data-k="log">log</button><button class="calc-key" data-k="7">7</button><button class="calc-key" data-k="8">8</button><button class="calc-key" data-k="9">9</button><button class="calc-key" data-k="/">/</button><button class="calc-key" data-k="%">%</button>
+        <button class="calc-key" data-k="pi">π</button><button class="calc-key" data-k="e">e</button><button class="calc-key" data-k="!">n!</button><button class="calc-key" data-k="logy">logᵧx</button><button class="calc-key" data-k="ex">eˣ</button><button class="calc-key" data-k="10x">10ˣ</button><button class="calc-key" data-k="4">4</button><button class="calc-key" data-k="5">5</button><button class="calc-key" data-k="6">6</button><button class="calc-key" data-k="*">×</button><button class="calc-key" data-k="recip">1/x</button>
+        <button class="calc-key" data-k="sin">sin</button><button class="calc-key" data-k="cos">cos</button><button class="calc-key" data-k="tan">tan</button><button class="calc-key" data-k="pow">xʸ</button><button class="calc-key" data-k="x3">x³</button><button class="calc-key" data-k="x2">x²</button><button class="calc-key" data-k="1">1</button><button class="calc-key" data-k="2">2</button><button class="calc-key" data-k="3">3</button><button class="calc-key" data-k="-">−</button><button class="calc-key calc-equals" data-k="=">=</button>
+        <button class="calc-key" data-k="asin">sin⁻¹</button><button class="calc-key" data-k="acos">cos⁻¹</button><button class="calc-key" data-k="atan">tan⁻¹</button><button class="calc-key" data-k="root">ʸ√x</button><button class="calc-key" data-k="cuberoot">∛</button><button class="calc-key" data-k="abs">|x|</button><button class="calc-key calc-zero" data-k="0">0</button><button class="calc-key" data-k=".">.</button><button class="calc-key" data-k="+">+</button>
+      </div>
+    </div>
+    <div class="calc-help-panel" id="calcHelpPanel" hidden>Use DEG or RAD for trigonometric functions. Enter an expression with the keypad, then press =. Supports parentheses, powers, roots, factorials, logarithms, hyperbolic functions, modulo and memory. Use logᵧx for logarithm of x to base y.</div>
+  </div>
+</div>
+<div class="modal" id="constantsModal" onclick="if(event.target===this)toggleConstants()"><div class="modal-card constant-modal-card"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><h2>Scientific Constants</h2><button class="btn" onclick="toggleConstants()">Close ✕</button></div><div class="constant-table-wrap"><table class="constant-table"><thead><tr><th>Quantity</th><th>Symbol</th><th>Value</th><th>Unit / note</th></tr></thead><tbody>
+<!--Copyright IATtards Mocking Committee -->
+<tr><td>Acceleration due to gravity (near Earth)</td><td>g</td><td>9.81 (often 9.8 or 10)</td><td>m s⁻²</td></tr>
+<tr><td>Newtonian gravitational constant</td><td>G</td><td>6.67430 × 10⁻¹¹</td><td>m³ kg⁻¹ s⁻²</td></tr>
+<tr><td>Standard atmospheric pressure</td><td>atm</td><td>101,325 (exact)</td><td>Pa</td></tr>
+<tr><td>Standard acceleration of gravity</td><td>g₀</td><td>9.80665 (exact)</td><td>m s⁻²</td></tr>
+<tr><td>Density of water (approx., near 4 °C)</td><td>ρ</td><td>1000</td><td>kg m⁻³</td></tr>
+<tr><td>Speed of sound in air (approx., 20 °C)</td><td>v</td><td>343</td><td>m s⁻¹; depends on conditions</td></tr>
+
+<tr><td>Boltzmann constant</td><td>k<sub>B</sub></td><td>1.380649 × 10⁻²³ (exact)</td><td>J K⁻¹</td></tr>
+<tr><td>Molar gas constant</td><td>R</td><td>8.314462618</td><td>J mol⁻¹ K⁻¹</td></tr>
+<tr><td>Avogadro constant</td><td>N<sub>A</sub></td><td>6.02214076 × 10²³ (exact)</td><td>mol⁻¹</td></tr>
+<tr><td>Stefan–Boltzmann constant</td><td>σ</td><td>5.670374419 × 10⁻⁸</td><td>W m⁻² K⁻⁴</td></tr>
+<tr><td>Wien displacement constant</td><td>b</td><td>2.897771955 × 10⁻³</td><td>m K</td></tr>
+<tr><td>Freezing point of water (at 1 atm)</td><td>T<sub>f</sub></td><td>273.15</td><td>K (0 °C)</td></tr>
+<tr><td>Boiling point of water (at 1 atm)</td><td>T<sub>b</sub></td><td>373.15</td><td>K (100 °C)</td></tr>
+
+<tr><td>Elementary charge</td><td>e</td><td>1.602176634 × 10⁻¹⁹ (exact)</td><td>C</td></tr>
+<tr><td>Vacuum permittivity</td><td>ε₀</td><td>8.8541878188 × 10⁻¹²</td><td>F m⁻¹</td></tr>
+<tr><td>Vacuum permeability</td><td>μ₀</td><td>1.25663706127 × 10⁻⁶ (approx.)</td><td>N A⁻²</td></tr>
+<tr><td>Coulomb constant</td><td>k<sub>e</sub> = 1/(4πε₀)</td><td>8.9875517923 × 10⁹</td><td>N m² C⁻²</td></tr>
+
+<tr><td>Speed of light in vacuum</td><td>c</td><td>299,792,458 (exact)</td><td>m s⁻¹</td></tr>
+<tr><td>Planck constant</td><td>h</td><td>6.62607015 × 10⁻³⁴ (exact)</td><td>J s</td></tr>
+<tr><td>Reduced Planck constant</td><td>ℏ</td><td>1.054571817 × 10⁻³⁴</td><td>J s</td></tr>
+<tr><td>Electron rest mass</td><td>m<sub>e</sub></td><td>9.1093837139 × 10⁻³¹</td><td>kg</td></tr>
+<tr><td>Proton rest mass</td><td>m<sub>p</sub></td><td>1.67262192595 × 10⁻²⁷</td><td>kg</td></tr>
+<tr><td>Neutron rest mass</td><td>m<sub>n</sub></td><td>1.67492750056 × 10⁻²⁷</td><td>kg</td></tr>
+<tr><td>Unified atomic mass constant</td><td>u</td><td>1.66053906892 × 10⁻²⁷</td><td>kg</td></tr>
+<tr><td>Rydberg constant</td><td>R<sub>∞</sub></td><td>1.0973731568 × 10⁷</td><td>m⁻¹</td></tr>
+
+<tr><td>Faraday constant</td><td>F</td><td>96,485.33212</td><td>C mol⁻¹</td></tr>
+<tr><td>Ideal gas constant (litre-atmosphere form)</td><td>R</td><td>0.082057</td><td>L atm mol⁻¹ K⁻¹</td></tr>
+<tr><td>Electron-volt</td><td>1 eV</td><td>1.602176634 × 10⁻¹⁹ (exact)</td><td>J</td></tr>
+<tr><td>Photon-energy shortcut</td><td>hc</td><td>1239.84</td><td>eV nm; E(eV) = 1239.84/λ(nm)</td></tr>
+<tr><td>Standard calorie (thermochemical)</td><td>cal</td><td>4.184</td><td>J</td></tr>
+<tr><td>1 litre</td><td>L</td><td>1 × 10⁻³</td><td>m³</td></tr>
+<tr><td>1 atmosphere</td><td>atm</td><td>1.01325 × 10⁵</td><td>Pa</td></tr>
+<tr><td>1 electron-volt</td><td>eV</td><td>1.602176634 × 10⁻¹⁹</td><td>J</td></tr>
+<tr><td>1 nanometre</td><td>nm</td><td>1 × 10⁻⁹</td><td>m</td></tr>
+<tr><td>1 ångström</td><td>Å</td><td>1 × 10⁻¹⁰</td><td>m</td></tr>
+</tbody></table></div><div class="constant-note">Some values are exact by SI definition; others are rounded reference values. Approximate quantities such as g, water density and speed of sound depend on local conditions. For numerical problems, follow any value or approximation explicitly supplied in the question.</div><div class="constant-modal-actions"><button class="btn primary" onclick="toggleConstants()">Close</button></div></div></div></div>
+<div class="modal image-modal" id="imageModal" onclick="this.classList.remove('open')"><img id="zoomImage" alt="Enlarged question figure"></div>
+<div class="modal" id="submitReviewModal" onclick="if(event.target===this)closeSubmitReview()"><div class="modal-card" style="max-width:760px;max-height:90vh;overflow:auto"><h2>Submit Examination</h2><p style="color:var(--muted)">Please review your response status before final submission.</p><div id="submitReviewContent"></div><div style="display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-top:18px"><button class="btn" type="button" onclick="closeSubmitReview()">Return to Exam</button><button class="btn primary" type="button" onclick="confirmSubmitTest()">Submit Test</button></div></div></div>
+<div class="modal" id="summaryModal" onclick="if(event.target===this)closeSummary()"><div class="modal-card results-modal-card"><h2>Test Results</h2><div class="results-modal-content"><div id="summaryText"></div><div id="sectionSummary"></div><div class="result-controls"><label for="resultFilter">Filter:</label><select id="resultFilter" onchange="filterResultRows(this.value)"><option value="all">All questions</option><option value="correct">Correct</option><option value="incorrect">Incorrect</option><option value="unanswered">Unanswered</option><option value="marked">Marked for review</option><option value="notvisited">Not visited</option><option value="excluded">Excluded / dropped</option></select><button class="btn" type="button" onclick="filterResultRows('all')">Reset filter</button></div><h3 style="margin:14px 0 8px">Question-by-question review</h3><div class="result-table-wrap"><table class="result-table"><thead><tr><th>Position</th><th>Original Q.</th><th>Subject</th><th>Your answer</th><th>Key</th><th>Result</th><th>Marks</th><th>Time</th><th>Explanation / note</th><th>View</th></tr></thead><tbody id="resultRows"></tbody></table></div><p class="result-note">The answer key and contributor solution notes are revealed after submission. INC OPT questions are excluded from automatic scoring; DROPPED questions receive the +4 award specified in the source solutions.</p><div class="navgroup" style="justify-content:flex-end;margin-top:16px"><button class="btn" onclick="closeSummary()">Review Paper (Read-only)</button><button class="btn primary" onclick="exportAnswers()">Export Result Sheet (CSV)</button></div><section class="feedback-section"><h3>Share your feedback</h3><p class="result-note">Help improve this mock test. Feedback is optional.</p><iframe class="feedback-embed" title="Solvay Group feedback form" src="https://docs.google.com/forms/d/e/1FAIpQLSdazfNsBZYGhaILLYUCzHhuKckf5tlDfUBeyz9giV6_AWO82Q/viewform?embedded=true" loading="lazy">Loading feedback form…</iframe></section></div></div></div>
+<div class="modal" id="instructionsModal" onclick="if(event.target===this)showInstructions(false)"><div class="modal-card instructions-modal-card"><div><p align="left" style="
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: #2031f0;user-select: none;">REMINDER:Note that the clock is ticking. Kindly close this window to attend the questions </p></div><h2 align="center">Instructions</h2><div class="instructions-modal-content">
+  
+  <p class="preexam-center-title">Please read the instructions carefully</p>
+    <h4 class="preexam-section-title">General Instructions:</h4>
+    <ol class="preexam-instruction-list">
+     <li>The examination is a computer-based test. Use the question palette to move between questions.</li>
+     <li>Select one option for each multiple-choice question. Your selected response is saved when you choose <b>Save &amp; Next</b>.</li>
+     <li>The Question Palette on the right side of the screen shows the status of each question using the following symbols:</li>
+    
+    <div class="preexam-legend">
+     <div class="preexam-legend-row"><span class="preexam-symbol nv">1</span><span>You have not visited the question yet.</span></div>
+     <div class="preexam-legend-row"><span class="preexam-symbol na">2</span><span>You have visited but have not answered the question.</span></div>
+     <div class="preexam-legend-row"><span class="preexam-symbol ans">3</span><span>You have answered the question.</span></div>
+     <div class="preexam-legend-row"><span class="preexam-symbol mark">4</span><span>You have NOT answered the question, but have marked it for review.</span></div>
+     <div class="preexam-legend-row"><span class="preexam-symbol markans">5</span><span>You have answered and marked the question for review.</span></div>
+    </div>
+    <li>You can click on the ">" arrow which appears to the left of question palette to collapse the question palette thereby maximizing the question window. To view the question palette again, you can click on "< " which appears on the right side of question window.</li>
+    <li>You can click on your "Profile" image on top right corner of your screen to change the language during the exam for entire question paper. On clicking of Profile image you will get a drop-down to change the question content to the desired language. (In this mock this is not available)</li>
+    <li>You can click on The Downward facing arrow to navigate to the bottom and Upward facing arrow to navigate to the top of the question area, without scrolling.</li>
+    <li>
+        <h4>How to navigate:</h4>
+        <ol type="a">
+          <li><b>Save &amp; Next:</b> Saves your selected answer and moves to the next question.</li>
+          <li><b>Clear Response:</b> Removes the selected answer for the current question.</li>
+          <li><b>Mark for Review &amp; Next:</b> Marks the current question for review and moves forward. An answered question marked for review remains eligible for evaluation.</li>
+          <li>You can use the subject tabs and question palette to move between sections and questions.</li>
+        </ol>
+    </li>  
+    <li> <h4> For answering a multiple choice type question:</h4>
+        <ol type="a">
+        <li>To select your answer, click on the button of one of the options</li>
+        <li>To deselect your chosen answer, click on the button of the chosen option again or click on the Clear Response button</li>
+        <li>To change your chosen answer, click on the button of another option</li>
+        <li>To save your answer, you MUST click on the Save & Next button</li>
+        <li>To mark the question for review, click on the Mark for Review & Next button.</li>
+        To change your answer to a question that has already been answered, first select that question for answering and then follow the procedure for answering that type of question.
+        </ol>
+    </li> 
+    <li><h4>Procedure for answering a multiple choice type question:</h4>
+
+      <ol type="i">
+        <li>To select your answer, click on the button of one of the options</li>
+        <li>To deselect your chosen answer, click on the button of the chosen option again or click on the Clear Response button</li>
+        <li>To change your chosen answer, click on the button of another option</li>
+        <li>To save your answer, you MUST click on the Save & Next button</li>
+        <li>To mark the question for review, click on the Mark for Review & Next button.</li>
+
+        <p>To change your answer to a question that has already been answered, first select that question for answering and then follow the procedure for answering that type of question.</p>
+      </ol>
+      </li>
+    </ol>
+    <h3>About the Question Paper:</h3>
+     <ol>
+      <li>The Computer Based Test (CBT) contains <b id="overviewQuestionCount">60</b> multiple-choice questions, divided into subject-wise sections.</li>
+     </ol>
+     <table style="
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #222;">
+    <thead>
+        <tr>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">S.No</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Section Name</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Number of Questions</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Marks per Question</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Total Marks</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Negative Marks</th>
+            <th style="border: 1px solid #555; padding: 8px; text-align: left;">Duration</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="border: 1px solid #555; padding: 8px;">1</td>
+            <td style="border: 1px solid #555; padding: 8px;">Physics</td>
+            <td style="border: 1px solid #555; padding: 8px;">15</td>
+            <td style="border: 1px solid #555; padding: 8px;">+4</td>
+            <td style="border: 1px solid #555; padding: 8px;">60</td>
+            <td style="border: 1px solid #555; padding: 8px;">−1</td>
+            <td rowspan="4" style="border: 1px solid #555; padding: 8px; text-align: center; vertical-align: middle;">180 minutes</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid #555; padding: 8px;">2</td>
+            <td style="border: 1px solid #555; padding: 8px;">Chemistry</td>
+            <td style="border: 1px solid #555; padding: 8px;">15</td>
+            <td style="border: 1px solid #555; padding: 8px;">+4</td>
+            <td style="border: 1px solid #555; padding: 8px;">60</td>
+            <td style="border: 1px solid #555; padding: 8px;">−1</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid #555; padding: 8px;">3</td>
+            <td style="border: 1px solid #555; padding: 8px;">Mathematics</td>
+            <td style="border: 1px solid #555; padding: 8px;">15</td>
+            <td style="border: 1px solid #555; padding: 8px;">+4</td>
+            <td style="border: 1px solid #555; padding: 8px;">60</td>
+            <td style="border: 1px solid #555; padding: 8px;">−1</td>
+        </tr>
+        <tr>
+            <td style="border: 1px solid #555; padding: 8px;">4</td>
+            <td style="border: 1px solid #555; padding: 8px;">Biology</td>
+            <td style="border: 1px solid #555; padding: 8px;">15</td>
+            <td style="border: 1px solid #555; padding: 8px;">+4</td>
+            <td style="border: 1px solid #555; padding: 8px;">60</td>
+            <td style="border: 1px solid #555; padding: 8px;">−1</td>
+        </tr>
+    </tbody>
+</table>
+     <p><b>Marking scheme:</b> +4 for each correct answer, 0 for an unanswered question and −1 for each incorrect answer.</p>
+     <p><b>Duration:</b> 180 minutes (3 hours). The countdown begins only after you select “I am ready to begin”. The test will submit automatically when the timer reaches zero.</p>
+     <p><b>Navigation:</b> You may move between questions and sections using the question palette and navigation controls. Your responses and review marks are retained as you navigate.</p>
+     <p>Maximum marks available in this CBT are 240. Dropped questions [DROPPED] will be considered as +4 while questions with all incorrect options will be dropped from the making altogether.</p>
+     <p>The total marks obtained by a candidate out of 240 will be shown in the result summary.</p>
+     <p>The countdown timer at the top, right-hand side of the screen will display the remaining time,
+        time available for you to complete the examination.</p>
+     <p>PwD candidates eligible for extra time may leave the exam hall anytime between 180 and 240 minutes. Others will be required to finish and leave after 180 minutes. No one will be allowed to leave before 180 minutes.</p>
+     <p>All the exam halls are under video surveillance, and all your activities are closely monitored. You are therefore cautioned not to indulge in any unfair activities. Such activities would lead to the cancellation of your candidature.</p>
+     <p>Questions which are "Answered" and those that are "Answered and Marked for Review" will be considered for evaluation.</p>
+     <h2 align="center">ALL THE BEST</h2>
+</div><div class="instructions-modal-footer"><div><button class="btn primary" onclick="showInstructions(false)">Close</button></div></div></div></div>
+<!--Copyright IATtards Mocking Committee -->
+<!-- Excluded questions error"10":true,"16":true,"31":true,"39":true-->
+<script>
+
+const Q=null; /* question data removed: loaded from data/ */
+const ranges=null; /* question data removed: loaded from data/ */
+const ANSWER_KEY=null; /* question data removed: loaded from data/ */
+const KEY_NOTES=null; /* question data removed: loaded from data/ */
+const EXCLUDED_QUESTIONS = {};
+const BONUS_QUESTIONS = {};
+function isAnswerCorrect(questionNumber, selectedOption){const key=ANSWER_KEY[questionNumber];return Array.isArray(key)?key.includes(selectedOption):selectedOption===key}
+function answerKeyLabel(questionNumber){const key=ANSWER_KEY[questionNumber];return Array.isArray(key)?key.join(' / '):(key||'')}
+
+// Shuffle question order independently inside each subject at every fresh page load.
+// Internal question IDs (q.n) remain unchanged so answers and review states stay attached to the right question.
+function shuffleWithinSections(){
+ const reordered=ranges.flatMap(section=>{
+  const items=Q.filter(q=>q.subj===section.name);
+  for(let i=items.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]];}
+  return items;
+ });
+ Q.splice(0,Q.length,...reordered);
+}
+shuffleWithinSections();
+let current=0,answers={},visited=new Set(),marked=new Set(),seconds=10800,finished=false,sessionStarted=false,examDeadline=null;
+let tabAwaySince=null,tabAwayCount=0,misconductDeduction=0,examForfeited=false;
+const IAT2026_SESSION_KEY='solvay_iat_2026_session_v1';
+const questionTimeMs={};let timeTrackingQuestion=null,timeTrackingStart=0;
+function accrueQuestionTime(){if(timeTrackingQuestion!==null&&timeTrackingStart){questionTimeMs[timeTrackingQuestion]=(questionTimeMs[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);}timeTrackingQuestion=Q[current]?.n??null;timeTrackingStart=Date.now();}
+
+function saveSession(){
+ if(!sessionStarted||finished||!examDeadline)return;
+ try{
+  const times={...questionTimeMs};
+  if(timeTrackingQuestion!==null&&timeTrackingStart){
+   times[timeTrackingQuestion]=(times[timeTrackingQuestion]||0)+Math.max(0,Date.now()-timeTrackingStart);
+  }
+  localStorage.setItem(IAT2026_SESSION_KEY,JSON.stringify({
+   version:1,started:true,deadline:examDeadline,seconds,current,
+   order:Q.map(q=>q.n),answers,visited:[...visited],marked:[...marked],questionTimeMs:times,
+   tabAwaySince,tabAwayCount,misconductDeduction,examForfeited
+  }));
+ }catch(error){console.warn('IAT 2026 session could not be saved in this browser.',error);}
+}
+function clearSavedSession(){
+ try{localStorage.removeItem(IAT2026_SESSION_KEY);}catch(error){}
+}
+function restoreSavedSession(){
+ let saved;
+ try{const raw=localStorage.getItem(IAT2026_SESSION_KEY);if(!raw)return;saved=JSON.parse(raw);}
+ catch(error){clearSavedSession();return;}
+ const ids=Q.map(q=>q.n);
+ if(!saved||saved.version!==1||saved.started!==true||!Number.isFinite(saved.deadline)||
+    !Array.isArray(saved.order)||saved.order.length!==ids.length||
+    new Set(saved.order).size!==ids.length||saved.order.some(n=>!ids.includes(n))||
+    !saved.answers||typeof saved.answers!=='object'||Array.isArray(saved.answers)){
+  clearSavedSession();return;
+ }
+ const resume=confirm('An unfinished IAT 2026 attempt was found on this device. Resume your saved attempt?\\n\\nYour original timer will continue from when you left.');
+ if(!resume){clearSavedSession();return;}
+ const byId=new Map(Q.map(q=>[q.n,q]));
+ Q.splice(0,Q.length,...saved.order.map(n=>byId.get(n)));
+ current=Number.isInteger(saved.current)?Math.max(0,Math.min(Q.length-1,saved.current)):0;
+ answers={};
+ for(const [n,a] of Object.entries(saved.answers)){
+  if(ids.includes(Number(n))&&['A','B','C','D'].includes(a))answers[n]=a;
+ }
+ visited=new Set(Array.isArray(saved.visited)?saved.visited.filter(n=>ids.includes(n)):[]);
+ marked=new Set(Array.isArray(saved.marked)?saved.marked.filter(n=>ids.includes(n)):[]);
+ for(const [n,ms] of Object.entries(saved.questionTimeMs||{})){
+  if(ids.includes(Number(n))&&Number.isFinite(ms)&&ms>=0)questionTimeMs[n]=ms;
+ }
+ sessionStarted=true;
+ tabAwaySince=Number.isFinite(saved.tabAwaySince)?saved.tabAwaySince:null;
+ tabAwayCount=Number.isInteger(saved.tabAwayCount)?Math.max(0,Math.min(4,saved.tabAwayCount)):0;
+ misconductDeduction=Number.isFinite(saved.misconductDeduction)?Math.max(0,saved.misconductDeduction):0;
+ examForfeited=saved.examForfeited===true;
+ examDeadline=saved.deadline;
+ seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
+ $('preexamInstructions').classList.remove('active');
+ $('preexamOverview').classList.remove('active');
+ render();
+ if(seconds<=0){finishTest(true);return;}
+ startExamClock();
+ processTabReturn();
+}
+
+function formatTimeMs(ms){const s=Math.floor((ms||0)/1000),m=Math.floor(s/60),r=s%60;return `${m}:${String(r).padStart(2,'0')}`;}
+function questionTime(n){return questionTimeMs[n]||0;}
+const $=id=>document.getElementById(id);const letters=['A','B','C','D'];
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+const SCIENTIFIC_NAMES = ['Rana tigrina','Ornithorhynchus','Psittacula','Trichophyton','Selanginella','Psitaculla','Hibiscus','Ginkgo','Pisum','Datura','Merchantia','Asparagus'];
+// Question and option strings may contain trusted HTML (figures, tables). Keep those tags
+// as markup and escape only the text between them, so a "<" in maths stays literal.
+const HTML_TAG_RE=/(<\/?(?:div|span|img|p|br|table|thead|tbody|tr|th|td|sub|sup|i|b|em|strong)(?=[\s\/>])[^<>]*>)/gi;
+function scientificMarkup(value){
+ return String(value??'').split(HTML_TAG_RE).map((part,i)=>i%2?part:scientificText(part)).join('');
+}
+function scientificText(value){
+ let out=esc(value);
+ for(const name of SCIENTIFIC_NAMES){
+  const safe=esc(name).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+  out=out.replace(new RegExp('\\b'+safe+'\\b','g'),'<i>'+safe+'</i>');
+ }
+ return out;
+}
+function formatQuestionStem(value){
+ const source=String(value??'');
+ const parts=[]; let cursor=0;
+ const re=/\\\((.*?)\\\)([.,;:]?)/gs; let match;
+ while((match=re.exec(source))!==null){
+  const before=source.slice(cursor,match.index);
+  const expression=match[1]; const punctuation=match[2]||'';
+  const hasMathRelation=/(=|\\to|\\rightarrow|\\leftrightarrow|\\approx|\\propto|\\leq|\\geq|\\ne)/.test(expression);
+  // Only promote an equation to display mode when the source clearly introduces
+  // it as a standalone item (after a colon, a line break, or at the start).
+  // An equals sign alone is not enough: equations embedded in prose stay inline.
+  const displayEquation=hasMathRelation &&
+    (before.trim()==='' || /:\s*$/.test(before) || /\n\s*$/.test(before));
+  if(displayEquation){
+   const lead=before.trim()?'<p>'+scientificMarkup(before)+'</p>':'';
+   parts.push(lead+'<div class="question-equation">\\['+expression+'\\]</div><p>'+punctuation);
+  }else{
+   parts.push(scientificMarkup(before)+'\\('+expression+'\\)'+punctuation);
+  }
+  cursor=re.lastIndex;
+ }
+ parts.push(scientificMarkup(source.slice(cursor)));
+ let html=parts.join('');
+ // Remove empty paragraphs created when an equation begins a stem or follows a paragraph boundary.
+ html=html.replace(/<p><\/p>/g,'');
+ return html.includes('<p>')?html:'<p>'+html+'</p>';
+}
+function formatOptionText(value){return scientificMarkup(value);}
+const SOLUTION_HTML=null; /* question data removed: loaded from data/ */
+
+function formatSolutionNote(s, questionNumber){
+ const curated = questionNumber !== undefined ? SOLUTION_HTML[String(questionNumber)] : null;
+ if(curated) return `<div class="solution-content">${curated}</div>`;
+ const plain = String(s ?? '').trim();
+ if(!plain) return '<div class="solution-content"><p>No solution note available.</p></div>';
+ // No inferred subscript/superscript conversion: preserve contributor wording as text.
+ // Emphasise named solution sections without guessing which character sequences are equations.
+ let safe = esc(plain).replace(/\s+(?=(?:Actual Solution:|Intuitive Solution:|Step \d+:))/g, '<br>');
+ safe = safe.replace(/(Actual Solution:|Intuitive Solution:|Step \d+:)/g, '<strong>$1</strong>');
+ return `<div class="solution-content"><p>${safe}</p></div>`;
+}
+function clearMathTypeset(root){
+ if(root && window.MathJax && typeof MathJax.typesetClear==='function'){
+  try{MathJax.typesetClear([root]);}catch(e){console.warn('MathJax clear skipped:',e);}
+ }
+}
+function typesetMath(root){
+ if(!root)return;
+ const run=()=>{
+  if(window.MathJax && typeof MathJax.typesetPromise==='function'){
+   return MathJax.typesetPromise([root]).catch(e=>console.warn('MathJax typesetting failed:',e));
+  }
+ };
+ if(window.MathJax && MathJax.startup && MathJax.startup.promise){MathJax.startup.promise.then(run).catch(e=>console.warn('MathJax startup failed:',e));}
+ else if(window.MathJax && typeof MathJax.typesetPromise==='function'){run();}
+}
+function sectionIndex(){return ranges.findIndex(s=>current>=s.a-1&&current<s.b)}function section(){return ranges[sectionIndex()]}
+function status(n){if(marked.has(n))return answers[n]?'marked-answered':'marked';if(answers[n])return 'answered';if(visited.has(n))return 'not-answered';return 'not-visited'}
+function statusLabel(n){return ({'not-visited':'Not Visited','not-answered':'Not Answered','answered':'Answered','marked':'Marked for Review','marked-answered':'Marked for Review & Answered'})[status(n)]}
+function stepSubject(direction){const next=Math.max(0,Math.min(ranges.length-1,sectionIndex()+direction));goTo(ranges[next].a-1)}
+function scrollToQuestionPaper(){const el=$('questionScroll');if(el){el.scrollTop=0;el.scrollIntoView({behavior:'smooth',block:'start'})}}
+function renderSubjects(){let si=sectionIndex();$('subjects').innerHTML=ranges.map((s,i)=>`<button class="${i===si?'active':''}" title="${s.name} Section · Questions ${s.a}–${s.b}" data-tooltip="${s.name} Section · Questions ${s.a}–${s.b}" onclick="goTo(${s.a-1})">${s.name} <span class="ref-tab-info" title="${s.name} section information" data-tooltip="${s.name} section information">i</span></button>`).join('')}
+
+let simulationMode = false;
+let simRenderTimer = null;
+let simRenderToken = 0;
+function render(){
+  if(!simulationMode){renderCore();return;}
+  const token=++simRenderToken;
+  const overlay=$('simTransitionOverlay');
+  if(overlay)overlay.classList.add('active');
+  if(simRenderTimer)clearTimeout(simRenderTimer);
+  simRenderTimer=setTimeout(()=>{
+    if(token!==simRenderToken)return;
+    renderCore();
+    if(overlay)overlay.classList.remove('active');
+    simRenderTimer=null;
+  },400+Math.floor(Math.random()*2201));
+}
+function renderCore(){accrueQuestionTime();clearMathTypeset($('question'));let q=Q[current],sec=section();visited.add(q.n);renderSubjects();$('sectionLabel').textContent=sec.name+' · Questions '+sec.a+'–'+sec.b;$('progress').textContent=`Question ${current+1} of ${Q.length}`;$('responseLabel').textContent=statusLabel(q.n);$('prev').disabled=current===0;$('next').textContent=current===Q.length-1?'Finish Test':'Save & Next →';
+ let stem=q.stemHtml? q.stemHtml : formatQuestionStem(q.stem);
+stem=`<div class="latex-question">${stem}</div>`;
+ let media='',inlineOptionImages={};if(q.media&&q.media.length){const optionFromLabel=m=>m.option||(m.label.match(/(?:structure set in option|diagram, option)\s*([A-D])/i)||[])[1];const optionMedia=q.media.filter(m=>optionFromLabel(m));const questionMedia=q.media.filter(m=>!optionFromLabel(m));optionMedia.forEach(m=>{const letter=optionFromLabel(m);inlineOptionImages[letter]=`<span class="choice-media"><img src="${m.data}" alt="${esc(m.label||('Option '+letter))}" onclick="zoomImage(event,this.src)" loading="eager"></span>`});media=questionMedia.map(m=>`<div class="inline-figure"><img src="${m.data}" alt="${esc(m.label||'Question figure')}" onclick="zoomImage(event,this.src)" loading="eager"></div>`).join('')}
+ let opts=q.opts.map(([letter,text])=>{const correct=finished&&isAnswerCorrect(q.n,letter),selected=answers[q.n]===letter;const cls=finished?(correct?'review-correct-option':selected&&!correct?'review-wrong-option':''):'';const tag=finished?(correct?' <span class="review-option-tag" style="color:#218a4c">✓ Correct</span>':selected&&!correct?' <span class="review-option-tag" style="color:#c0392b">✗ Your answer</span>':''):'';return `<label class="choice ${selected?'selected':''} ${text===''?'image-option':''} ${cls}"><input type="radio" name="q${q.n}" value="${esc(letter)}" ${selected?'checked':''} ${finished?'disabled':''} onchange="setAnswer(${q.n},'${esc(letter)}')"><span class="letter">${esc(letter)}</span><span class="option-text">${text===''?'':formatOptionText(text)}${inlineOptionImages[letter]||''}${tag}</span></label>`;}).join('');
+ $('question').innerHTML=`<div class="inline-question-down"><button type="button" onclick="jumpQuestionScroll('bottom')" title="Scroll down through question" aria-label="Scroll down"><img alt="" src="data:image/png;base64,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"></button></div><article class="card ${q.n===22?'q22-card':''}"><div class="qheader"><span class="qnumber">Question ${current+1}</span><span class="subject-pill">${esc(q.subj)}</span></div><div class="qbody"><div class="stem">${stem}${media}</div><div class="choices-title">Select one response</div><div class="choices">${opts}</div>${finished?`<div class="review-note-box"><b>Solution / note:</b><br>${formatSolutionNote(KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'No solution note available.',q.n)}</div>`:''}</div></article>`;typesetMath($('question'));renderPalette();renderCounts();saveSession();}
+function renderPalette(){let sec=section();$('paletteHeading').textContent=`${sec.name} · Questions ${sec.a}–${sec.b}`;$('palette').innerHTML=Array.from({length:sec.b-sec.a+1},(_,i)=>{let index=sec.a-1+i,q=Q[index],displayNumber=index+1;return `<button title="Question ${displayNumber}: ${statusLabel(q.n)}" aria-label="Question ${displayNumber}: ${statusLabel(q.n)}" class="palette-badge ${status(q.n)} ${index===current?'current':''}" onclick="goTo(${index})">${displayNumber}</button>`}).join('')}
+function renderCounts(){let counts={'not-visited':0,'not-answered':0,'answered':0,'marked':0,'marked-answered':0};Q.forEach(q=>counts[status(q.n)]++);$('responseCounts').innerHTML=`<div class="ref-status-item"><span class="preexam-symbol ans">${counts.answered}</span><span>Answered</span></div><div class="ref-status-item"><span class="preexam-symbol na">${counts['not-answered']}</span><span>Not Answered</span></div><div class="ref-status-item"><span class="ref-status-count not-visited">${counts['not-visited']}</span><span>Not Visited</span></div><div class="ref-status-item"><span class="preexam-symbol mark">${counts.marked}</span><span>Marked for Review</span></div><div class="ref-status-item wide"><span class="preexam-symbol markans">${counts['marked-answered']}</span><span>Answered &amp; Marked for Review</span></div>`}
+function setAnswer(n,letter){if(finished)return;answers[n]=letter;render()}
+function goTo(n){current=Math.max(0,Math.min(Q.length-1,n));render()}function nextQ(){if(finished)return;if(current<Q.length-1){current++;render()}else finishTest()}function prevQ(){if(current>0){current--;render()}}function clearAns(){if(finished)return;delete answers[Q[current].n];render()}
+function markAndNext(){if(finished)return;marked.add(Q[current].n);if(current<Q.length-1)current++;render()}
+function showSubmitReview(){
+ const counts={'answered':0,'not-answered':0,'not-visited':0,'marked':0,'marked-answered':0};
+ Q.forEach(q=>counts[status(q.n)]++);
+ const attempted=counts.answered+counts['marked-answered'];
+ const sections=ranges.map(r=>{
+  const qs=Q.filter(q=>q.subj===r.name);
+  const done=qs.filter(q=>!!answers[q.n]).length;
+  const review=qs.filter(q=>marked.has(q.n)).length;
+  return '<tr><td>'+esc(r.name)+'</td><td>'+done+' / '+qs.length+'</td><td>'+review+'</td></tr>';
+ }).join('');
+ $('submitReviewContent').innerHTML='<div class="result-summary" style="grid-template-columns:repeat(auto-fit,minmax(125px,1fr))"><div class="result-stat"><strong>'+attempted+'</strong><span>Attempted</span></div><div class="result-stat"><strong>'+counts['not-answered']+'</strong><span>Visited, not answered</span></div><div class="result-stat"><strong>'+counts['not-visited']+'</strong><span>Not visited</span></div><div class="result-stat"><strong>'+counts.marked+'</strong><span>Marked for review</span></div><div class="result-stat"><strong>'+counts['marked-answered']+'</strong><span>Answered &amp; marked</span></div></div><h3 style="margin:16px 0 8px">Section-wise summary</h3><div style="overflow:auto"><table class="result-table" style="min-width:0"><thead><tr><th>Subject</th><th>Attempted</th><th>Marked for review</th></tr></thead><tbody>'+sections+'</tbody></table></div><p class="result-note">Attempted includes questions with a selected answer, including those also marked for review. You can return to the exam without submitting.</p>';
+ $('submitReviewModal').classList.add('open');
+}
+function closeSubmitReview(){$('submitReviewModal').classList.remove('open')}
+function confirmSubmitTest(){closeSubmitReview();finishTest(true)}
+function finishTest(auto=false){
+ if(finished){$('summaryModal').classList.add('open');return;}
+ if(!auto){showSubmitReview();return;}
+  accrueQuestionTime();timeTrackingQuestion=null;timeTrackingStart=0;
+ const scorable=Q.filter(q=>Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n));
+ const excluded=Q.filter(q=>Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n));
+ const bonus=Q.filter(q=>Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n));
+ const correct=scorable.filter(q=>isAnswerCorrect(q.n,answers[q.n])).length;
+ const wrong=scorable.filter(q=>answers[q.n] && !isAnswerCorrect(q.n,answers[q.n])).length;
+ const unanswered=scorable.length-correct-wrong;
+ const rawScore=correct*4-wrong+bonus.length*4;
+ const score=rawScore-misconductDeduction, maximum=(scorable.length+bonus.length)*4;
+ finished=true;
+ sessionStarted=false;clearSavedSession();
+ render();
+ $('summaryText').innerHTML=`${examForfeited?'<p class="result-total" style="color:#b42318;font-weight:800">EXAM CANCELLED — fourth tab-away violation.</p>':''}<div class="result-summary"><div class="result-stat"><strong>${score} / ${maximum}</strong><span>Total score</span></div><div class="result-stat"><strong>${correct}</strong><span>Correct (+4)</span></div><div class="result-stat"><strong>${wrong}</strong><span>Incorrect (−1)</span></div><div class="result-stat"><strong>${unanswered}</strong><span>Unanswered (0)</span></div><div class="result-stat"><strong>${bonus.length}</strong><span>DROPPED (+4 each)</span></div></div><p class="result-total">Marking: ${correct} × 4 − ${wrong} × 1 + ${bonus.length} × 4 (DROPPED-question awards) − ${misconductDeduction} (tab-away penalties) = ${score} marks.</p><p><b>Tab-away incidents:</b> ${tabAwayCount} · <b>Penalty:</b> −${misconductDeduction} marks${examForfeited?' · <b>Status:</b> CANCELLED':''}</p><p><b>Answer-key-scored questions:</b> ${scorable.length} of 60 · <b>DROPPED awards:</b> ${bonus.map(q=>'Q'+q.n).join(', ')} · <b>INC OPT excluded from automatic scoring:</b> ${excluded.map(q=>'Q'+q.n).join(', ')} · <b>Maximum available:</b> ${maximum} marks · <b>Marked for review:</b> ${marked.size}</p>`;
+ clearMathTypeset($('resultRows'));$('resultRows').innerHTML=Q.map((q,i)=>{
+  const key=answerKeyLabel(q.n); const choice=answers[q.n]||'';
+  const isBonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
+  const isExcluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
+  const result=isBonus?'DROPPED — +4 award':isExcluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect';
+  const marks=isBonus?'+4':isExcluded?'—':!choice?'0':isAnswerCorrect(q.n,choice)?'+4':'−1';
+  const cls=(isBonus||isExcluded)?'excluded':!choice?'':isAnswerCorrect(q.n,choice)?'correct':'incorrect';
+  const note=KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'';
+  const filt=(isBonus||isExcluded)?'excluded':!choice?'unanswered':isAnswerCorrect(q.n,choice)?'correct':'incorrect';const time=formatTimeMs(questionTime(q.n));return `<tr class="${cls}" data-result-filter="${filt}" data-marked="${marked.has(q.n)?'yes':'no'}" data-visited="${visited.has(q.n)?'yes':'no'}"><td>${i+1}</td><td>${q.n}</td><td>${esc(q.subj)}</td><td>${choice||'—'}</td><td>${key||'—'}</td><td>${result}</td><td class="mark">${marks}</td><td>${time}</td><td class="solution-note">${formatSolutionNote(note,q.n)}</td><td><button class="result-view-btn" onclick="viewResultQuestion(${i})">View</button></td></tr>`;
+ }).join('');
+ $('summaryModal').classList.add('open');
+ typesetMath($('resultRows'));
+}
+function closeSummary(){$('summaryModal').classList.remove('open')}
+function filterResultRows(filter){document.querySelectorAll('#resultRows tr').forEach(row=>{const f=row.dataset.resultFilter,m=row.dataset.marked==='yes',v=row.dataset.visited==='yes';row.style.display=(filter==='all'||f===filter||(filter==='marked'&&m)||(filter==='notvisited'&&!v))?'':'none';});}
+function viewResultQuestion(index){$('summaryModal').classList.remove('open');current=Math.max(0,Math.min(Q.length-1,index));render();}
+function showInstructions(open=true){$('instructionsModal').classList.toggle('open',open)}
+function zoomImage(ev,src){ev.stopPropagation();$('zoomImage').src=src;$('imageModal').classList.add('open')}
+function exportAnswers(){
+ const rows=finished
+  ? [['Exam Position','Original Question','Subject','Your Answer','Correct Answer','Result','Marks','Explanation / note'],...Q.map((q,i)=>{
+     const key=answerKeyLabel(q.n);const choice=answers[q.n]||'';
+     const bonus=Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n);
+     const excluded=Object.prototype.hasOwnProperty.call(EXCLUDED_QUESTIONS,q.n);
+     const result=bonus?'DROPPED — +4 award':excluded?'INC OPT — not auto-scored':!choice?'Unanswered':isAnswerCorrect(q.n,choice)?'Correct':'Incorrect';
+     const marks=bonus?'+4':excluded?'':!choice?0:isAnswerCorrect(q.n,choice)?4:-1;
+     const note=KEY_NOTES[q.n]||EXCLUDED_QUESTIONS[q.n]||'';
+     return [i+1,q.n,q.subj,choice,key,result,marks,note];
+   })]
+  : [['Exam Position','Original Question','Subject','Your Answer','Status'],...Q.map((q,i)=>[i+1,q.n,q.subj,answers[q.n]||'',statusLabel(q.n)])];
+ let csv=rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download=finished?'iat_mock_test_1_october_2025_result_sheet.csv':'iat_mock_test_1_october_2025_responses.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+function toggleCalc(){ $('calcModal').classList.toggle('open'); if($('calcModal').classList.contains('open'))document.querySelector('#calcModal .calc-window').classList.remove('calc-minimized') }
+function toggleConstants(){ $('constantsModal').classList.toggle('open') }
+let calcExpr='',calcMemoryValue=0,calcLastValue=0,calcJustEvaluated=false,calcAngle='DEG',calcAwaitSeparator='';
+function calcDisplayExpr(){const e=document.getElementById('calcExpression');if(e)e.value=calcExpr;}
+function calcDisplayValue(v){const d=document.getElementById('calcDisplay');if(d)d.value=String(v);}
+function setCalcAngle(v){calcAngle=v;}
+function toggleCalcHelp(){const p=document.getElementById('calcHelpPanel');p.hidden=!p.hidden;}
+function minimizeCalc(){document.querySelector('#calcModal .calc-window').classList.toggle('calc-minimized');}
+function drawCalcKeys(){}
+const calcTooltips={'sinh':'Hyperbolic sine','cosh':'Hyperbolic cosine','tanh':'Hyperbolic tangent','asinh':'Inverse hyperbolic sine','acosh':'Inverse hyperbolic cosine','atanh':'Inverse hyperbolic tangent','log2':'Base-2 logarithm','ln':'Natural logarithm','log':'Common logarithm','logy':'Logarithm to base y','sqrt':'Square root','root':'y-th root','cuberoot':'Cube root','pow':'Raise to a power','x2':'Square','x3':'Cube','recip':'Reciprocal','abs':'Absolute value','ex':'Exponential e to the x','10x':'10 to the x','!':'Factorial','mod':'Modulo','pi':'Pi','e':'Euler number','asin':'Inverse sine','acos':'Inverse cosine','atan':'Inverse tangent'};
+document.querySelectorAll('#calcKeys [data-k]').forEach(b=>{b.title=calcTooltips[b.dataset.k]||('Insert '+b.textContent.trim());b.setAttribute('aria-label',b.title);b.addEventListener('click',()=>calcKey(b.dataset.k));});
+function calcInsert(v){if(calcJustEvaluated && /[0-9.]|pi|e/.test(v))calcExpr='';calcJustEvaluated=false;calcExpr+=v;calcDisplayExpr();}
+function calcKey(k){
+ const unary={'sin':'sin(','cos':'cos(','tan':'tan(','asin':'asin(','acos':'acos(','atan':'atan(','sinh':'sinh(','cosh':'cosh(','tanh':'tanh(','asinh':'asinh(','acosh':'acosh(','atanh':'atanh(','sqrt':'sqrt(','log':'log10(','log2':'log2(','ln':'ln(','exp':'exp(','ex':'exp(','10x':'pow10(','x2':'^2','x3':'^3','recip':'^-1','abs':'abs(','cuberoot':'cbrt(','root':'root(','logy':'logbase(','!':'!','%':'%','pow':'^','pi':'pi','e':'e','mod':' mod '};
+ if(k==='C'){calcExpr='';calcDisplayExpr();calcDisplayValue('0');calcJustEvaluated=false;return;}
+ if(k==='⌫'){calcExpr=calcExpr.slice(0,-1);calcDisplayExpr();calcDisplayValue(calcExpr||'0');return;}
+ if(k==='+/-'){if(calcExpr){try{const v=calcEvaluate(calcExpr);calcExpr=String(-v);calcDisplayExpr();calcDisplayValue(calcExpr);}catch{calcExpr='-('+calcExpr+')';calcDisplayExpr();}}return;}
+ if(k==='='){try{const v=calcEvaluate(calcExpr);if(!Number.isFinite(v))throw Error();calcLastValue=v;calcDisplayValue(Number(v.toPrecision(12)));calcExpr=String(Number(v.toPrecision(12)));calcDisplayExpr();calcJustEvaluated=true;}catch{calcDisplayValue('Error');calcJustEvaluated=true;}return;}
+ if(k==='x2'||k==='x3'||k==='recip'){calcExpr+=' '+unary[k];calcDisplayExpr();return;}
+ if(k==='!'){calcExpr+='!';}
+ else if(k==='%'){calcExpr+='%';}
+ else if(k==='root'||k==='logy'){const fn=k==='root'?'root':'logbase';if(calcAwaitSeparator===fn){calcExpr+=',';calcAwaitSeparator='';}else{calcExpr+=fn+'(';calcAwaitSeparator=fn;}}
+ else if(unary[k])calcInsert(unary[k]);
+ else if(k==='÷')calcInsert('/');else if(k==='×')calcInsert('*');else if(k==='−')calcInsert('-');else if(k==='π')calcInsert('pi');else if(k==='^')calcInsert('^');else calcInsert(k);
+ calcDisplayValue(calcExpr||'0');calcDisplayExpr();
+}
+function calcMemory(op){let v;try{v=calcExpr?calcEvaluate(calcExpr):Number(calcDisplayValueRead());}catch{v=calcLastValue;}
+ if(op==='MC')calcMemoryValue=0; if(op==='MR'){calcExpr+=String(calcMemoryValue);calcDisplayExpr();calcDisplayValue(calcExpr);} if(op==='MS')calcMemoryValue=v;if(op==='M+')calcMemoryValue+=v;if(op==='M-')calcMemoryValue-=v;}
+function calcDisplayValueRead(){return document.getElementById('calcDisplay').value;}
+function calcEvaluate(input){
+ const src=(input||'').replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-');
+ const tokens=src.match(/(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?|[A-Za-z][A-Za-z0-9]*|[(),+\-*/^!,%]/gi)||[];
+ if(tokens.join('')!==src.replace(/\s+/g,''))throw Error('Invalid expression');
+ let i=0;const peek=()=>tokens[i],take=()=>tokens[i++];
+ const funcs={sin:x=>Math.sin(calcAngle==='DEG'?x*Math.PI/180:x),cos:x=>Math.cos(calcAngle==='DEG'?x*Math.PI/180:x),tan:x=>Math.tan(calcAngle==='DEG'?x*Math.PI/180:x),asin:x=>calcAngle==='DEG'?Math.asin(x)*180/Math.PI:Math.asin(x),acos:x=>calcAngle==='DEG'?Math.acos(x)*180/Math.PI:Math.acos(x),atan:x=>calcAngle==='DEG'?Math.atan(x)*180/Math.PI:Math.atan(x),sinh:Math.sinh,cosh:Math.cosh,tanh:Math.tanh,asinh:Math.asinh,acosh:Math.acosh,atanh:Math.atanh,sqrt:Math.sqrt,cbrt:Math.cbrt,abs:Math.abs,ln:Math.log,log10:Math.log10,log2:Math.log2,exp:Math.exp,pow10:x=>10**x};
+ const fact=n=>{if(n<0||n>170||!Number.isInteger(n))throw Error('Factorial domain');let r=1;for(let j=2;j<=n;j++)r*=j;return r;};
+ function primary(){let t=take();if(t===undefined)throw Error('Missing operand');if(t==='+')return unary();if(t==='-')return -unary();if(t==='('){let v=expression(0);if(take()!==')')throw Error('Missing )');return v;}
+   if(/^\d/.test(t)||/^\.\d/.test(t))return Number(t);
+   if(t.toLowerCase()==='pi')return Math.PI;if(t.toLowerCase()==='e')return Math.E;
+   if(funcs[t.toLowerCase()]){let name=t.toLowerCase();if(take()!=='(')throw Error('Expected (');let a=expression(0);if(take()!==')')throw Error('Missing )');return funcs[name](a);}
+   if(t.toLowerCase()==='root'||t.toLowerCase()==='logbase'){if(take()!=='(')throw Error('Expected (');let a=expression(0);if(take()!==',')throw Error('Use comma between arguments');let b=expression(0);if(take()!==')')throw Error('Missing )');return t.toLowerCase()==='root'?b**(1/a):Math.log(b)/Math.log(a);}
+   throw Error('Unknown value');
+ }
+ function unary(){return primary();}
+ function postfix(){let v=primary();while(peek()==='!'||peek()==='%'){let op=take();v=op==='!'?fact(v):v/100;}return v;}
+ function power(){let v=postfix();if(peek()==='^'){take();v=v**unary();}return v;}
+ function term(){let v=power();while(['*','/','mod'].includes((peek()||'').toLowerCase())){let op=take().toLowerCase(),b=power();v=op==='*'?v*b:op==='/'?v/b:v%b;}return v;}
+ function expression(min){let v=term();while(peek()==='+'||peek()==='-'){let op=take(),b=term();v=op==='+'?v+b:v-b;}return v;}
+ const result=expression(0);if(i!==tokens.length)throw Error('Unexpected token');return result;
+}
+const calculator=document.getElementById('calc-window');const header=document.getElementById('calc-titlebar');let dragging=false,offsetX=0,offsetY=0;
+header.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;const rect=calculator.getBoundingClientRect();calculator.style.position='fixed';calculator.style.left=rect.left+'px';calculator.style.top=rect.top+'px';calculator.style.right='auto';calculator.style.bottom='auto';offsetX=e.clientX-rect.left;offsetY=e.clientY-rect.top;dragging=true;header.setPointerCapture(e.pointerId);});
+header.addEventListener('pointermove',e=>{if(!dragging)return;let x=e.clientX-offsetX,y=e.clientY-offsetY;x=Math.max(0,Math.min(x,window.innerWidth-calculator.offsetWidth));y=Math.max(0,Math.min(y,window.innerHeight-calculator.offsetHeight));calculator.style.left=x+'px';calculator.style.top=y+'px';});
+header.addEventListener('pointerup',()=>{dragging=false;});header.addEventListener('pointercancel',()=>{dragging=false;});
+// Exam rendering and countdown are started only after the candidate accepts the declaration.
+
+// Randomise question order within each subject on every fresh opening.
+// Original question numbers remain stable for answer keys, images and review state.
+//<!--Copyright IATtards Mocking Committee -->
+function shuffleQuestionsWithinSections(){
+ const reordered=ranges.flatMap(section=>{
+  const items=Q.filter(q=>q.subj===section.name);
+  for(let i=items.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]];}
+  return items;
+ });
+ Q.splice(0,Q.length,...reordered);
+}
+shuffleQuestionsWithinSections();
+
+let examClock=null;
+function jumpQuestionScroll(edge){const el=$('questionScroll');if(!el)return;el.scrollTo({top:edge==='bottom'?el.scrollHeight:0,behavior:'smooth'});}
+function showGeneralInstructions(){
+ $('preexamOverview').classList.remove('active');
+ $('preexamInstructions').classList.add('active');
+ $('preexamInstructions').querySelector('.preexam-scroll').scrollTop=0;
+}
+function showExamOverview(){
+ populateExamOverview();
+ $('preexamInstructions').classList.remove('active');
+ $('preexamOverview').classList.add('active');
+ $('preexamOverview').querySelector('.preexam-scroll').scrollTop=0;
+}
+function populateExamOverview(){
+ $('overviewQuestionCount').textContent=Q.length;
+ $('overviewSections').innerHTML=ranges.map((r,i)=>{
+  const count=Q.filter(q=>q.subj===r.name).length;
+  const scored=Q.filter(q=>q.subj===r.name&&Object.prototype.hasOwnProperty.call(ANSWER_KEY,q.n)).length;
+  const bonus=Q.filter(q=>q.subj===r.name&&Object.prototype.hasOwnProperty.call(BONUS_QUESTIONS,q.n)).length;
+  return `<tr><td>${i+1}</td><td>${esc(r.name)}</td><td class="num">${count}</td><td>+4</td><td>${(scored+bonus)*4}</td><td>−1</td>${i===0?`<td rowspan="${ranges.length}">180 minutes</td>`:''}</tr>`;
+ }).join('');
+}
+
+const simOverlayMarkup='<div id="simTransitionOverlay" aria-live="polite"><div class="sim-loading-box">Loading...</div></div>';
+document.body.insertAdjacentHTML('beforeend',simOverlayMarkup);
+document.querySelectorAll('input[name="interfaceMode"]').forEach(radio=>{
+ radio.addEventListener('change',()=>{
+  simulationMode=radio.checked&&radio.value==='simulation';
+  document.body.classList.toggle('simulation-mode',simulationMode);
+ });
+});
+$('preexamInstructions').querySelector('.preexam-footer .preexam-next').addEventListener('click',showExamOverview);
+$('preexamOverview').querySelector('.preexam-footer .preexam-next:not(#beginExamButton)').addEventListener('click',showGeneralInstructions);
+function updateBeginButtonState(){
+ $('beginExamButton').disabled=!$('preexamAgree').checked||!$('preexamLanguage').value;
+}
+$('preexamAgree').addEventListener('change',updateBeginButtonState);
+$('preexamLanguage').addEventListener('change',updateBeginButtonState);
+$('beginExamButton').addEventListener('click',beginExam);
+function beginExam(){
+ if(!$('preexamAgree').checked||!$('preexamLanguage').value){updateBeginButtonState();return;}
+ clearSavedSession();
+ tabAwaySince=null;tabAwayCount=0;misconductDeduction=0;examForfeited=false;
+ sessionStarted=true;
+ examDeadline=Date.now()+seconds*1000;
+ $('preexamInstructions').classList.remove('active');
+ $('preexamOverview').classList.remove('active');
+ saveSession();
+ render();
+ startExamClock();
+}
+function processTabReturn(){
+ if(!sessionStarted||finished||tabAwaySince===null)return;
+ const awayDuration=Date.now()-tabAwaySince;
+ tabAwaySince=null;
+ if(awayDuration<120000){saveSession();return;}
+ tabAwayCount=Math.min(4,tabAwayCount+1);
+ if(tabAwayCount===1){
+  alert('WARNING: You were away from the exam tab for more than 2 minutes. This is your first recorded incident. A second incident deducts 2 marks; a fourth incident cancels the exam.');
+ }else if(tabAwayCount===2){
+  misconductDeduction+=2;
+  alert('TAB-AWAY PENALTY: This is your second incident. 2 marks have been deducted. One more incident deducts another 2 marks; a fourth incident cancels the exam.');
+ }else if(tabAwayCount===3){
+  misconductDeduction+=2;
+  alert('TAB-AWAY PENALTY: This is your third incident. Another 2 marks have been deducted (4 marks total). Your next qualifying incident will cancel the exam.');
+ }else{
+  examForfeited=true;
+  saveSession();
+  alert('EXAM CANCELLED: This is your fourth qualifying tab-away incident. Your attempt has been forfeited.');
+  finishTest(true);
+  return;
+ }
+ saveSession();
+}
+document.addEventListener('visibilitychange',()=>{
+ if(!sessionStarted||finished)return;
+ if(document.visibilityState==='hidden'){
+  if(tabAwaySince===null)tabAwaySince=Date.now();
+  saveSession();
+ }else if(document.visibilityState==='visible'){
+  processTabReturn();
+ }
+});
+
+function updateExamTimer(){
+ const h=String(Math.floor(seconds/3600)).padStart(2,'0');
+ const m=String(Math.floor(seconds%3600/60)).padStart(2,'0');
+ const ss=String(seconds%60).padStart(2,'0');
+ $('timer').textContent=`${h}:${m}:${ss}`;
+}
+function startExamClock(){
+ if(examClock)return;
+ updateExamTimer();
+ let saveTick=0;
+ examClock=setInterval(()=>{
+  if(finished){clearInterval(examClock);examClock=null;return;}
+  seconds=Math.max(0,Math.ceil((examDeadline-Date.now())/1000));
+  updateExamTimer();
+  if(seconds<=0){clearInterval(examClock);examClock=null;finishTest(true);return;}
+  if(++saveTick%5===0)saveSession();
+ },1000);
+}
+
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){['calcModal','constantsModal','imageModal','summaryModal','instructionsModal'].forEach(id=>$(id).classList.remove('open'))}});
+window.addEventListener('beforeunload',saveSession);
+restoreSavedSession();
+</script>
+<script>window.addEventListener('wheel', function(event) {
+  const resultsCard = document.querySelector('#summaryModal .results-modal-card');
+  if (resultsCard && resultsCard.contains(event.target)) return;
+  event.preventDefault();
+}, { passive: false });</script>
+</body></html>
+
+
+<!--Copyright IATtards Mocking Committee -->
